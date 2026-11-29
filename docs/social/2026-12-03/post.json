@@ -1,0 +1,176 @@
+{
+  "templateVersion": "2026-08-07-v7-instagram-trials",
+  "postDate": "2026-12-03",
+  "sourceDate": "2026-12-02",
+  "threadNumber": 290,
+  "answer": "BLOCK",
+  "clues": [
+    {
+      "word": "WRITER",
+      "connection": "Writer's block"
+    },
+    {
+      "word": "ROAD",
+      "connection": "Roadblock"
+    },
+    {
+      "word": "CHIP",
+      "connection": "Chip off the old block"
+    },
+    {
+      "word": "MENTAL",
+      "connection": "Mental block"
+    },
+    {
+      "word": "BUILDING",
+      "connection": "Building block"
+    }
+  ],
+  "caption": "Thread #290 🧵\n\nOne hidden word makes a word or phrase with each of the five clues.\n\nStart with WRITER. Swipe when you need another clue.\n\nHow many clues did you need?",
+  "altText": [
+    "Daily Thread #290. Clues revealed: WRITER. Find the word connecting all five clues.",
+    "Daily Thread #290. Clues revealed: WRITER, ROAD. Find the word connecting all five clues.",
+    "Daily Thread #290. Clues revealed: WRITER, ROAD, CHIP. Find the word connecting all five clues.",
+    "Daily Thread #290. Clues revealed: WRITER, ROAD, CHIP, MENTAL. Find the word connecting all five clues.",
+    "Daily Thread #290. Clues revealed: WRITER, ROAD, CHIP, MENTAL, BUILDING. Find the word connecting all five clues.",
+    "Daily Thread #290 answer: BLOCK. Connections: Writer's block, Roadblock, Chip off the old block, Mental block, Building block.",
+    "Daily Thread. One word, five clues, every day. Play free on iPhone through the link in bio."
+  ],
+  "reelCaption": "Could you connect all five? 🧵\n\nWRITER was clue one. How many clues did you need?\n\nComment 1–5. No spoilers 🤫\n\nPlay today’s Daily Thread free on iPhone. Link in bio.\n\n#DailyThread #WordGame #WordPuzzle #BrainTeaser",
+  "reelAltText": "Daily Thread #290 word-puzzle Reel. The clues WRITER, ROAD, CHIP, MENTAL, BUILDING appear one every five seconds. The answer BLOCK makes: Writer's block, Roadblock, Chip off the old block, Mental block, Building block.",
+  "reel": {
+    "threadNumber": 290,
+    "mode": "phrase",
+    "answer": "BLOCK",
+    "answerNarrationStartMs": 26600,
+    "clues": [
+      {
+        "word": "WRITER",
+        "connection": "Writer's block",
+        "highlight": "block"
+      },
+      {
+        "word": "ROAD",
+        "connection": "Roadblock",
+        "highlight": "block"
+      },
+      {
+        "word": "CHIP",
+        "connection": "Chip off the old block",
+        "highlight": "block"
+      },
+      {
+        "word": "MENTAL",
+        "connection": "Mental block",
+        "highlight": "block"
+      },
+      {
+        "word": "BUILDING",
+        "connection": "Building block",
+        "highlight": "block"
+      }
+    ]
+  },
+  "tiktokCaption": "Could you get it from clue one? 🧵\n\nComment the number of clues you needed: 1–5. No spoilers 🤫\n\nFollow for a new word puzzle every day.\n\n#DailyThreadToday #WordGame #WordPuzzle #BrainTeaser",
+  "tiktokReel": {
+    "threadNumber": 290,
+    "mode": "phrase",
+    "answer": "BLOCK",
+    "answerNarrationStartMs": 26600,
+    "clues": [
+      {
+        "word": "WRITER",
+        "connection": "Writer's block",
+        "highlight": "block"
+      },
+      {
+        "word": "ROAD",
+        "connection": "Roadblock",
+        "highlight": "block"
+      },
+      {
+        "word": "CHIP",
+        "connection": "Chip off the old block",
+        "highlight": "block"
+      },
+      {
+        "word": "MENTAL",
+        "connection": "Mental block",
+        "highlight": "block"
+      },
+      {
+        "word": "BUILDING",
+        "connection": "Building block",
+        "highlight": "block"
+      }
+    ],
+    "question": "How many clues did you need?",
+    "cta": "Follow for a new puzzle every day"
+  },
+  "instagramTrial": null,
+  "tiktokGrowth": {
+    "sourceDate": "2026-06-07",
+    "threadNumber": 112,
+    "answer": "DUST",
+    "clues": [
+      {
+        "word": "PAN",
+        "connection": "Dustpan"
+      },
+      {
+        "word": "STAR",
+        "connection": "Stardust"
+      },
+      {
+        "word": "SAW",
+        "connection": "Sawdust"
+      },
+      {
+        "word": "BITE",
+        "connection": "Bite the dust"
+      },
+      {
+        "word": "GOLD",
+        "connection": "Gold dust"
+      }
+    ],
+    "format": "video",
+    "caption": "Thread #112 🧵\n\nCan you connect all five words? 🧵\n\nComment the number of clues you needed: 1–5. No spoilers 🤫\n\nFollow for a new word puzzle every day.\n\n#DailyThreadArchive #WordGame #WordPuzzle #BrainTeaser",
+    "reel": {
+      "threadNumber": 112,
+      "mode": "phrase",
+      "answer": "DUST",
+      "answerNarrationStartMs": 26600,
+      "clues": [
+        {
+          "word": "PAN",
+          "connection": "Dustpan",
+          "highlight": "Dust"
+        },
+        {
+          "word": "STAR",
+          "connection": "Stardust",
+          "highlight": "dust"
+        },
+        {
+          "word": "SAW",
+          "connection": "Sawdust",
+          "highlight": "dust"
+        },
+        {
+          "word": "BITE",
+          "connection": "Bite the dust",
+          "highlight": "dust"
+        },
+        {
+          "word": "GOLD",
+          "connection": "Gold dust",
+          "highlight": "dust"
+        }
+      ],
+      "question": "How many clues did you need?",
+      "cta": "Follow for a new puzzle every day"
+    }
+  },
+  "generatedAt": "2026-11-29T15:41:18.161Z"
+}

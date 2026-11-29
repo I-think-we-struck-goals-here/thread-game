@@ -1,0 +1,35 @@
+{
+  "threadNumber": 112,
+  "mode": "phrase",
+  "answer": "DUST",
+  "answerNarrationStartMs": 26600,
+  "clues": [
+    {
+      "word": "PAN",
+      "connection": "Dustpan",
+      "highlight": "Dust"
+    },
+    {
+      "word": "STAR",
+      "connection": "Stardust",
+      "highlight": "dust"
+    },
+    {
+      "word": "SAW",
+      "connection": "Sawdust",
+      "highlight": "dust"
+    },
+    {
+      "word": "BITE",
+      "connection": "Bite the dust",
+      "highlight": "dust"
+    },
+    {
+      "word": "GOLD",
+      "connection": "Gold dust",
+      "highlight": "dust"
+    }
+  ],
+  "question": "How many clues did you need?",
+  "cta": "Follow for a new puzzle every day"
+}
