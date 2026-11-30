@@ -1,0 +1,33 @@
+{
+  "threadNumber": 291,
+  "mode": "phrase",
+  "answer": "STRAIGHT",
+  "answerNarrationStartMs": 26600,
+  "clues": [
+    {
+      "word": "NARROW",
+      "connection": "Straight and narrow",
+      "highlight": "Straight"
+    },
+    {
+      "word": "JACKET",
+      "connection": "Straitjacket",
+      "highlight": "Strait"
+    },
+    {
+      "word": "FACE",
+      "connection": "Straight-faced",
+      "highlight": "Straight"
+    },
+    {
+      "word": "FORWARD",
+      "connection": "Straightforward",
+      "highlight": "Straight"
+    },
+    {
+      "word": "LINE",
+      "connection": "Straight line",
+      "highlight": "Straight"
+    }
+  ]
+}
