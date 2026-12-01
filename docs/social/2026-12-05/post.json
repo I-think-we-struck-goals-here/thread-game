@@ -1,0 +1,176 @@
+{
+  "templateVersion": "2026-08-07-v7-instagram-trials",
+  "postDate": "2026-12-05",
+  "sourceDate": "2026-12-04",
+  "threadNumber": 292,
+  "answer": "TICK",
+  "clues": [
+    {
+      "word": "CLOCK",
+      "connection": "Clock ticking"
+    },
+    {
+      "word": "BOMB",
+      "connection": "Ticking time bomb"
+    },
+    {
+      "word": "OFF",
+      "connection": "Tick someone off"
+    },
+    {
+      "word": "BOX",
+      "connection": "Tick the box"
+    },
+    {
+      "word": "CROSS",
+      "connection": "Tick or cross"
+    }
+  ],
+  "caption": "Thread #292 🧵\n\nOne hidden word makes a word or phrase with each of the five clues.\n\nStart with CLOCK. Swipe when you need another clue.\n\nHow many clues did you need?",
+  "altText": [
+    "Daily Thread #292. Clues revealed: CLOCK. Find the word connecting all five clues.",
+    "Daily Thread #292. Clues revealed: CLOCK, BOMB. Find the word connecting all five clues.",
+    "Daily Thread #292. Clues revealed: CLOCK, BOMB, OFF. Find the word connecting all five clues.",
+    "Daily Thread #292. Clues revealed: CLOCK, BOMB, OFF, BOX. Find the word connecting all five clues.",
+    "Daily Thread #292. Clues revealed: CLOCK, BOMB, OFF, BOX, CROSS. Find the word connecting all five clues.",
+    "Daily Thread #292 answer: TICK. Connections: Clock ticking, Ticking time bomb, Tick someone off, Tick the box, Tick or cross.",
+    "Daily Thread. One word, five clues, every day. Play free on iPhone through the link in bio."
+  ],
+  "reelCaption": "Could you connect all five? 🧵\n\nCLOCK was clue one. How many clues did you need?\n\nComment 1–5. No spoilers 🤫\n\nPlay today’s Daily Thread free on iPhone. Link in bio.\n\n#DailyThread #WordGame #WordPuzzle #BrainTeaser",
+  "reelAltText": "Daily Thread #292 word-puzzle Reel. The clues CLOCK, BOMB, OFF, BOX, CROSS appear one every five seconds. The answer TICK makes: Clock ticking, Ticking time bomb, Tick someone off, Tick the box, Tick or cross.",
+  "reel": {
+    "threadNumber": 292,
+    "mode": "phrase",
+    "answer": "TICK",
+    "answerNarrationStartMs": 26600,
+    "clues": [
+      {
+        "word": "CLOCK",
+        "connection": "Clock ticking",
+        "highlight": "tick"
+      },
+      {
+        "word": "BOMB",
+        "connection": "Ticking time bomb",
+        "highlight": "Tick"
+      },
+      {
+        "word": "OFF",
+        "connection": "Tick someone off",
+        "highlight": "Tick"
+      },
+      {
+        "word": "BOX",
+        "connection": "Tick the box",
+        "highlight": "Tick"
+      },
+      {
+        "word": "CROSS",
+        "connection": "Tick or cross",
+        "highlight": "Tick"
+      }
+    ]
+  },
+  "tiktokCaption": "Could you get it from clue one? 🧵\n\nComment the number of clues you needed: 1–5. No spoilers 🤫\n\nFollow for a new word puzzle every day.\n\n#DailyThreadToday #WordGame #WordPuzzle #BrainTeaser",
+  "tiktokReel": {
+    "threadNumber": 292,
+    "mode": "phrase",
+    "answer": "TICK",
+    "answerNarrationStartMs": 26600,
+    "clues": [
+      {
+        "word": "CLOCK",
+        "connection": "Clock ticking",
+        "highlight": "tick"
+      },
+      {
+        "word": "BOMB",
+        "connection": "Ticking time bomb",
+        "highlight": "Tick"
+      },
+      {
+        "word": "OFF",
+        "connection": "Tick someone off",
+        "highlight": "Tick"
+      },
+      {
+        "word": "BOX",
+        "connection": "Tick the box",
+        "highlight": "Tick"
+      },
+      {
+        "word": "CROSS",
+        "connection": "Tick or cross",
+        "highlight": "Tick"
+      }
+    ],
+    "question": "How many clues did you need?",
+    "cta": "Follow for a new puzzle every day"
+  },
+  "instagramTrial": null,
+  "tiktokGrowth": {
+    "sourceDate": "2026-06-09",
+    "threadNumber": 114,
+    "answer": "CREAM",
+    "clues": [
+      {
+        "word": "SUN",
+        "connection": "Suncream"
+      },
+      {
+        "word": "CROP",
+        "connection": "Cream of the crop"
+      },
+      {
+        "word": "SOUR",
+        "connection": "Sour cream"
+      },
+      {
+        "word": "ICE",
+        "connection": "Ice cream"
+      },
+      {
+        "word": "WHIPPED",
+        "connection": "Whipped cream"
+      }
+    ],
+    "format": "video",
+    "caption": "Thread #114 🧵\n\nCan you connect all five words? 🧵\n\nComment the number of clues you needed: 1–5. No spoilers 🤫\n\nFollow for a new word puzzle every day.\n\n#DailyThreadArchive #WordGame #WordPuzzle #BrainTeaser",
+    "reel": {
+      "threadNumber": 114,
+      "mode": "phrase",
+      "answer": "CREAM",
+      "answerNarrationStartMs": 26600,
+      "clues": [
+        {
+          "word": "SUN",
+          "connection": "Suncream",
+          "highlight": "cream"
+        },
+        {
+          "word": "CROP",
+          "connection": "Cream of the crop",
+          "highlight": "Cream"
+        },
+        {
+          "word": "SOUR",
+          "connection": "Sour cream",
+          "highlight": "cream"
+        },
+        {
+          "word": "ICE",
+          "connection": "Ice cream",
+          "highlight": "cream"
+        },
+        {
+          "word": "WHIPPED",
+          "connection": "Whipped cream",
+          "highlight": "cream"
+        }
+      ],
+      "question": "How many clues did you need?",
+      "cta": "Follow for a new puzzle every day"
+    }
+  },
+  "generatedAt": "2026-12-01T00:20:02.477Z"
+}

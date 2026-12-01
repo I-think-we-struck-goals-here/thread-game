@@ -1,0 +1,35 @@
+{
+  "threadNumber": 114,
+  "mode": "phrase",
+  "answer": "CREAM",
+  "answerNarrationStartMs": 26600,
+  "clues": [
+    {
+      "word": "SUN",
+      "connection": "Suncream",
+      "highlight": "cream"
+    },
+    {
+      "word": "CROP",
+      "connection": "Cream of the crop",
+      "highlight": "Cream"
+    },
+    {
+      "word": "SOUR",
+      "connection": "Sour cream",
+      "highlight": "cream"
+    },
+    {
+      "word": "ICE",
+      "connection": "Ice cream",
+      "highlight": "cream"
+    },
+    {
+      "word": "WHIPPED",
+      "connection": "Whipped cream",
+      "highlight": "cream"
+    }
+  ],
+  "question": "How many clues did you need?",
+  "cta": "Follow for a new puzzle every day"
+}
