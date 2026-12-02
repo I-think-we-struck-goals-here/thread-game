@@ -1,0 +1,33 @@
+{
+  "threadNumber": 293,
+  "mode": "phrase",
+  "answer": "CHARM",
+  "answerNarrationStartMs": 26600,
+  "clues": [
+    {
+      "word": "LUCKY",
+      "connection": "Lucky charm",
+      "highlight": "charm"
+    },
+    {
+      "word": "PRINCE",
+      "connection": "Prince Charming",
+      "highlight": "Charm"
+    },
+    {
+      "word": "BRACELET",
+      "connection": "Charm bracelet",
+      "highlight": "Charm"
+    },
+    {
+      "word": "THIRD",
+      "connection": "Third time's a charm",
+      "highlight": "charm"
+    },
+    {
+      "word": "OFFENSIVE",
+      "connection": "Charm offensive",
+      "highlight": "Charm"
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "templateVersion": "2026-08-07-v7-instagram-trials",
+  "postDate": "2026-12-06",
+  "sourceDate": "2026-12-05",
+  "threadNumber": 293,
+  "answer": "CHARM",
+  "clues": [
+    {
+      "word": "LUCKY",
+      "connection": "Lucky charm"
+    },
+    {
+      "word": "PRINCE",
+      "connection": "Prince Charming"
+    },
+    {
+      "word": "BRACELET",
+      "connection": "Charm bracelet"
+    },
+    {
+      "word": "THIRD",
+      "connection": "Third time's a charm"
+    },
+    {
+      "word": "OFFENSIVE",
+      "connection": "Charm offensive"
+    }
+  ],
+  "caption": "Thread #293 🧵\n\nOne hidden word makes a word or phrase with each of the five clues.\n\nStart with LUCKY. Swipe when you need another clue.\n\nHow many clues did you need?",
+  "altText": [
+    "Daily Thread #293. Clues revealed: LUCKY. Find the word connecting all five clues.",
+    "Daily Thread #293. Clues revealed: LUCKY, PRINCE. Find the word connecting all five clues.",
+    "Daily Thread #293. Clues revealed: LUCKY, PRINCE, BRACELET. Find the word connecting all five clues.",
+    "Daily Thread #293. Clues revealed: LUCKY, PRINCE, BRACELET, THIRD. Find the word connecting all five clues.",
+    "Daily Thread #293. Clues revealed: LUCKY, PRINCE, BRACELET, THIRD, OFFENSIVE. Find the word connecting all five clues.",
+    "Daily Thread #293 answer: CHARM. Connections: Lucky charm, Prince Charming, Charm bracelet, Third time's a charm, Charm offensive.",
+    "Daily Thread. One word, five clues, every day. Play free on iPhone through the link in bio."
+  ],
+  "reelCaption": "Could you connect all five? 🧵\n\nLUCKY was clue one. How many clues did you need?\n\nComment 1–5. No spoilers 🤫\n\nPlay today’s Daily Thread free on iPhone. Link in bio.\n\n#DailyThread #WordGame #WordPuzzle #BrainTeaser",
+  "reelAltText": "Daily Thread #293 word-puzzle Reel. The clues LUCKY, PRINCE, BRACELET, THIRD, OFFENSIVE appear one every five seconds. The answer CHARM makes: Lucky charm, Prince Charming, Charm bracelet, Third time's a charm, Charm offensive.",
+  "reel": {
+    "threadNumber": 293,
+    "mode": "phrase",
+    "answer": "CHARM",
+    "answerNarrationStartMs": 26600,
+    "clues": [
+      {
+        "word": "LUCKY",
+        "connection": "Lucky charm",
+        "highlight": "charm"
+      },
+      {
+        "word": "PRINCE",
+        "connection": "Prince Charming",
+        "highlight": "Charm"
+      },
+      {
+        "word": "BRACELET",
+        "connection": "Charm bracelet",
+        "highlight": "Charm"
+      },
+      {
+        "word": "THIRD",
+        "connection": "Third time's a charm",
+        "highlight": "charm"
+      },
+      {
+        "word": "OFFENSIVE",
+        "connection": "Charm offensive",
+        "highlight": "Charm"
+      }
+    ]
+  },
+  "tiktokCaption": "Could you get it from clue one? 🧵\n\nComment the number of clues you needed: 1–5. No spoilers 🤫\n\nFollow for a new word puzzle every day.\n\n#DailyThreadToday #WordGame #WordPuzzle #BrainTeaser",
+  "tiktokReel": {
+    "threadNumber": 293,
+    "mode": "phrase",
+    "answer": "CHARM",
+    "answerNarrationStartMs": 26600,
+    "clues": [
+      {
+        "word": "LUCKY",
+        "connection": "Lucky charm",
+        "highlight": "charm"
+      },
+      {
+        "word": "PRINCE",
+        "connection": "Prince Charming",
+        "highlight": "Charm"
+      },
+      {
+        "word": "BRACELET",
+        "connection": "Charm bracelet",
+        "highlight": "Charm"
+      },
+      {
+        "word": "THIRD",
+        "connection": "Third time's a charm",
+        "highlight": "charm"
+      },
+      {
+        "word": "OFFENSIVE",
+        "connection": "Charm offensive",
+        "highlight": "Charm"
+      }
+    ],
+    "question": "How many clues did you need?",
+    "cta": "Follow for a new puzzle every day"
+  },
+  "instagramTrial": null,
+  "tiktokGrowth": {
+    "sourceDate": "2026-06-10",
+    "threadNumber": 115,
+    "answer": "LONG",
+    "clues": [
+      {
+        "word": "WINDED",
+        "connection": "Long-winded"
+      },
+      {
+        "word": "SHOT",
+        "connection": "Long shot"
+      },
+      {
+        "word": "LIFE",
+        "connection": "Lifelong"
+      },
+      {
+        "word": "ISLAND",
+        "connection": "Long Island"
+      },
+      {
+        "word": "SLEEVE",
+        "connection": "Long sleeve"
+      }
+    ],
+    "format": "video",
+    "caption": "Thread #115 🧵\n\nCan you connect all five words? 🧵\n\nComment the number of clues you needed: 1–5. No spoilers 🤫\n\nFollow for a new word puzzle every day.\n\n#DailyThreadArchive #WordGame #WordPuzzle #BrainTeaser",
+    "reel": {
+      "threadNumber": 115,
+      "mode": "phrase",
+      "answer": "LONG",
+      "answerNarrationStartMs": 26600,
+      "clues": [
+        {
+          "word": "WINDED",
+          "connection": "Long-winded",
+          "highlight": "Long"
+        },
+        {
+          "word": "SHOT",
+          "connection": "Long shot",
+          "highlight": "Long"
+        },
+        {
+          "word": "LIFE",
+          "connection": "Lifelong",
+          "highlight": "long"
+        },
+        {
+          "word": "ISLAND",
+          "connection": "Long Island",
+          "highlight": "Long"
+        },
+        {
+          "word": "SLEEVE",
+          "connection": "Long sleeve",
+          "highlight": "Long"
+        }
+      ],
+      "question": "How many clues did you need?",
+      "cta": "Follow for a new puzzle every day"
+    }
+  },
+  "generatedAt": "2026-12-02T02:55:51.977Z"
+}
