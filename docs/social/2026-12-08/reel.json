@@ -1,0 +1,28 @@
+{
+  "threadNumber": 295,
+  "mode": "join",
+  "answer": "SAND",
+  "answerNarrationStartMs": 26600,
+  "clues": [
+    {
+      "word": "BEACH",
+      "connection": "Beach sand"
+    },
+    {
+      "word": "CASTLE",
+      "connection": "Sandcastle"
+    },
+    {
+      "word": "QUICK",
+      "connection": "Quicksand"
+    },
+    {
+      "word": "PAPER",
+      "connection": "Sandpaper"
+    },
+    {
+      "word": "STORM",
+      "connection": "Sandstorm"
+    }
+  ]
+}
