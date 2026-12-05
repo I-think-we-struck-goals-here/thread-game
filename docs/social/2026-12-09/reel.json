@@ -1,0 +1,33 @@
+{
+  "threadNumber": 296,
+  "mode": "phrase",
+  "answer": "ROPE",
+  "answerNarrationStartMs": 26600,
+  "clues": [
+    {
+      "word": "SHOW",
+      "connection": "Show someone the ropes",
+      "highlight": "rope"
+    },
+    {
+      "word": "TIGHT",
+      "connection": "Tightrope",
+      "highlight": "rope"
+    },
+    {
+      "word": "SKIP",
+      "connection": "Skipping rope",
+      "highlight": "rope"
+    },
+    {
+      "word": "JUMP",
+      "connection": "Jump rope",
+      "highlight": "rope"
+    },
+    {
+      "word": "TUG",
+      "connection": "Tug of war rope",
+      "highlight": "rope"
+    }
+  ]
+}
