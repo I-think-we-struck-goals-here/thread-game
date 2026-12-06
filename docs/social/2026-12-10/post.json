@@ -1,0 +1,171 @@
+{
+  "templateVersion": "2026-08-07-v7-instagram-trials",
+  "postDate": "2026-12-10",
+  "sourceDate": "2026-12-09",
+  "threadNumber": 297,
+  "answer": "SWING",
+  "clues": [
+    {
+      "word": "MOOD",
+      "connection": "Mood swing"
+    },
+    {
+      "word": "FULL",
+      "connection": "In full swing"
+    },
+    {
+      "word": "VOTE",
+      "connection": "Swing vote"
+    },
+    {
+      "word": "DOOR",
+      "connection": "Swinging door"
+    },
+    {
+      "word": "PORCH",
+      "connection": "Porch swing"
+    }
+  ],
+  "caption": "Thread #297 🧵\n\nOne hidden word makes a word or phrase with each of the five clues.\n\nStart with MOOD. Swipe when you need another clue.\n\nHow many clues did you need?",
+  "altText": [
+    "Daily Thread #297. Clues revealed: MOOD. Find the word connecting all five clues.",
+    "Daily Thread #297. Clues revealed: MOOD, FULL. Find the word connecting all five clues.",
+    "Daily Thread #297. Clues revealed: MOOD, FULL, VOTE. Find the word connecting all five clues.",
+    "Daily Thread #297. Clues revealed: MOOD, FULL, VOTE, DOOR. Find the word connecting all five clues.",
+    "Daily Thread #297. Clues revealed: MOOD, FULL, VOTE, DOOR, PORCH. Find the word connecting all five clues.",
+    "Daily Thread #297 answer: SWING. Connections: Mood swing, In full swing, Swing vote, Swinging door, Porch swing.",
+    "Daily Thread. One word, five clues, every day. Play free on iPhone through the link in bio."
+  ],
+  "reelCaption": "Could you connect all five? 🧵\n\nMOOD was clue one. How many clues did you need?\n\nComment 1–5. No spoilers 🤫\n\nPlay today’s Daily Thread free on iPhone. Link in bio.\n\n#DailyThread #WordGame #WordPuzzle #BrainTeaser",
+  "reelAltText": "Daily Thread #297 word-puzzle Reel. The clues MOOD, FULL, VOTE, DOOR, PORCH appear one every five seconds. The answer SWING makes: Mood swing, In full swing, Swing vote, Swinging door, Porch swing.",
+  "reel": {
+    "threadNumber": 297,
+    "mode": "phrase",
+    "answer": "SWING",
+    "answerNarrationStartMs": 26600,
+    "clues": [
+      {
+        "word": "MOOD",
+        "connection": "Mood swing",
+        "highlight": "swing"
+      },
+      {
+        "word": "FULL",
+        "connection": "In full swing",
+        "highlight": "swing"
+      },
+      {
+        "word": "VOTE",
+        "connection": "Swing vote",
+        "highlight": "Swing"
+      },
+      {
+        "word": "DOOR",
+        "connection": "Swinging door",
+        "highlight": "Swing"
+      },
+      {
+        "word": "PORCH",
+        "connection": "Porch swing",
+        "highlight": "swing"
+      }
+    ]
+  },
+  "tiktokCaption": "Could you get it from clue one? 🧵\n\nComment the number of clues you needed: 1–5. No spoilers 🤫\n\nFollow for a new word puzzle every day.\n\n#DailyThreadToday #WordGame #WordPuzzle #BrainTeaser",
+  "tiktokReel": {
+    "threadNumber": 297,
+    "mode": "phrase",
+    "answer": "SWING",
+    "answerNarrationStartMs": 26600,
+    "clues": [
+      {
+        "word": "MOOD",
+        "connection": "Mood swing",
+        "highlight": "swing"
+      },
+      {
+        "word": "FULL",
+        "connection": "In full swing",
+        "highlight": "swing"
+      },
+      {
+        "word": "VOTE",
+        "connection": "Swing vote",
+        "highlight": "Swing"
+      },
+      {
+        "word": "DOOR",
+        "connection": "Swinging door",
+        "highlight": "Swing"
+      },
+      {
+        "word": "PORCH",
+        "connection": "Porch swing",
+        "highlight": "swing"
+      }
+    ],
+    "question": "How many clues did you need?",
+    "cta": "Follow for a new puzzle every day"
+  },
+  "instagramTrial": null,
+  "tiktokGrowth": {
+    "sourceDate": "2026-06-14",
+    "threadNumber": 119,
+    "answer": "HARD",
+    "clues": [
+      {
+        "word": "DIE",
+        "connection": "Die Hard"
+      },
+      {
+        "word": "BALL",
+        "connection": "Hardball"
+      },
+      {
+        "word": "COPY",
+        "connection": "Hard copy"
+      },
+      {
+        "word": "CORE",
+        "connection": "Hardcore"
+      },
+      {
+        "word": "ROCK",
+        "connection": "Hard rock"
+      }
+    ],
+    "format": "video",
+    "caption": "Thread #119 🧵\n\nCan you connect all five words? 🧵\n\nComment the number of clues you needed: 1–5. No spoilers 🤫\n\nFollow for a new word puzzle every day.\n\n#DailyThreadArchive #WordGame #WordPuzzle #BrainTeaser",
+    "reel": {
+      "threadNumber": 119,
+      "mode": "join",
+      "answer": "HARD",
+      "answerNarrationStartMs": 26600,
+      "clues": [
+        {
+          "word": "DIE",
+          "connection": "Die Hard"
+        },
+        {
+          "word": "BALL",
+          "connection": "Hardball"
+        },
+        {
+          "word": "COPY",
+          "connection": "Hard copy"
+        },
+        {
+          "word": "CORE",
+          "connection": "Hardcore"
+        },
+        {
+          "word": "ROCK",
+          "connection": "Hard rock"
+        }
+      ],
+      "question": "How many clues did you need?",
+      "cta": "Follow for a new puzzle every day"
+    }
+  },
+  "generatedAt": "2026-12-06T15:47:48.615Z"
+}
