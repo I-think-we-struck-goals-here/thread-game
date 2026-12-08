@@ -1,0 +1,176 @@
+{
+  "templateVersion": "2026-08-07-v7-instagram-trials",
+  "postDate": "2026-12-12",
+  "sourceDate": "2026-12-11",
+  "threadNumber": 299,
+  "answer": "PEPPER",
+  "clues": [
+    {
+      "word": "SERGEANT",
+      "connection": "Sgt. Pepper's"
+    },
+    {
+      "word": "CORN",
+      "connection": "Peppercorn"
+    },
+    {
+      "word": "MINT",
+      "connection": "Peppermint"
+    },
+    {
+      "word": "SPRAY",
+      "connection": "Pepper spray"
+    },
+    {
+      "word": "SALT",
+      "connection": "Salt and pepper"
+    }
+  ],
+  "caption": "Thread #299 🧵\n\nOne hidden word makes a word or phrase with each of the five clues.\n\nStart with SERGEANT. Swipe when you need another clue.\n\nHow many clues did you need?",
+  "altText": [
+    "Daily Thread #299. Clues revealed: SERGEANT. Find the word connecting all five clues.",
+    "Daily Thread #299. Clues revealed: SERGEANT, CORN. Find the word connecting all five clues.",
+    "Daily Thread #299. Clues revealed: SERGEANT, CORN, MINT. Find the word connecting all five clues.",
+    "Daily Thread #299. Clues revealed: SERGEANT, CORN, MINT, SPRAY. Find the word connecting all five clues.",
+    "Daily Thread #299. Clues revealed: SERGEANT, CORN, MINT, SPRAY, SALT. Find the word connecting all five clues.",
+    "Daily Thread #299 answer: PEPPER. Connections: Sgt. Pepper's, Peppercorn, Peppermint, Pepper spray, Salt and pepper.",
+    "Daily Thread. One word, five clues, every day. Play free on iPhone through the link in bio."
+  ],
+  "reelCaption": "Could you connect all five? 🧵\n\nSERGEANT was clue one. How many clues did you need?\n\nComment 1–5. No spoilers 🤫\n\nPlay today’s Daily Thread free on iPhone. Link in bio.\n\n#DailyThread #WordGame #WordPuzzle #BrainTeaser",
+  "reelAltText": "Daily Thread #299 word-puzzle Reel. The clues SERGEANT, CORN, MINT, SPRAY, SALT appear one every five seconds. The answer PEPPER makes: Sgt. Pepper's, Peppercorn, Peppermint, Pepper spray, Salt and pepper.",
+  "reel": {
+    "threadNumber": 299,
+    "mode": "phrase",
+    "answer": "PEPPER",
+    "answerNarrationStartMs": 26600,
+    "clues": [
+      {
+        "word": "SERGEANT",
+        "connection": "Sgt. Pepper's",
+        "highlight": "Pepper"
+      },
+      {
+        "word": "CORN",
+        "connection": "Peppercorn",
+        "highlight": "Pepper"
+      },
+      {
+        "word": "MINT",
+        "connection": "Peppermint",
+        "highlight": "Pepper"
+      },
+      {
+        "word": "SPRAY",
+        "connection": "Pepper spray",
+        "highlight": "Pepper"
+      },
+      {
+        "word": "SALT",
+        "connection": "Salt and pepper",
+        "highlight": "pepper"
+      }
+    ]
+  },
+  "tiktokCaption": "Could you get it from clue one? 🧵\n\nComment the number of clues you needed: 1–5. No spoilers 🤫\n\nFollow for a new word puzzle every day.\n\n#DailyThreadToday #WordGame #WordPuzzle #BrainTeaser",
+  "tiktokReel": {
+    "threadNumber": 299,
+    "mode": "phrase",
+    "answer": "PEPPER",
+    "answerNarrationStartMs": 26600,
+    "clues": [
+      {
+        "word": "SERGEANT",
+        "connection": "Sgt. Pepper's",
+        "highlight": "Pepper"
+      },
+      {
+        "word": "CORN",
+        "connection": "Peppercorn",
+        "highlight": "Pepper"
+      },
+      {
+        "word": "MINT",
+        "connection": "Peppermint",
+        "highlight": "Pepper"
+      },
+      {
+        "word": "SPRAY",
+        "connection": "Pepper spray",
+        "highlight": "Pepper"
+      },
+      {
+        "word": "SALT",
+        "connection": "Salt and pepper",
+        "highlight": "pepper"
+      }
+    ],
+    "question": "How many clues did you need?",
+    "cta": "Follow for a new puzzle every day"
+  },
+  "instagramTrial": null,
+  "tiktokGrowth": {
+    "sourceDate": "2026-06-16",
+    "threadNumber": 121,
+    "answer": "DUCK",
+    "clues": [
+      {
+        "word": "LAME",
+        "connection": "Lame duck"
+      },
+      {
+        "word": "SITTING",
+        "connection": "Sitting duck"
+      },
+      {
+        "word": "UGLY",
+        "connection": "Ugly duckling"
+      },
+      {
+        "word": "DONALD",
+        "connection": "Donald Duck"
+      },
+      {
+        "word": "RUBBER",
+        "connection": "Rubber duck"
+      }
+    ],
+    "format": "video",
+    "caption": "Thread #121 🧵\n\nCan you connect all five words? 🧵\n\nComment the number of clues you needed: 1–5. No spoilers 🤫\n\nFollow for a new word puzzle every day.\n\n#DailyThreadArchive #WordGame #WordPuzzle #BrainTeaser",
+    "reel": {
+      "threadNumber": 121,
+      "mode": "phrase",
+      "answer": "DUCK",
+      "answerNarrationStartMs": 26600,
+      "clues": [
+        {
+          "word": "LAME",
+          "connection": "Lame duck",
+          "highlight": "duck"
+        },
+        {
+          "word": "SITTING",
+          "connection": "Sitting duck",
+          "highlight": "duck"
+        },
+        {
+          "word": "UGLY",
+          "connection": "Ugly duckling",
+          "highlight": "duck"
+        },
+        {
+          "word": "DONALD",
+          "connection": "Donald Duck",
+          "highlight": "Duck"
+        },
+        {
+          "word": "RUBBER",
+          "connection": "Rubber duck",
+          "highlight": "duck"
+        }
+      ],
+      "question": "How many clues did you need?",
+      "cta": "Follow for a new puzzle every day"
+    }
+  },
+  "generatedAt": "2026-12-08T00:45:51.557Z"
+}
