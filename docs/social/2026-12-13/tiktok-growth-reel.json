@@ -1,0 +1,35 @@
+{
+  "threadNumber": 122,
+  "mode": "phrase",
+  "answer": "APPLE",
+  "answerNarrationStartMs": 26600,
+  "clues": [
+    {
+      "word": "ADAM",
+      "connection": "Adam's apple",
+      "highlight": "apple"
+    },
+    {
+      "word": "BIG",
+      "connection": "Big Apple (New York)",
+      "highlight": "Apple"
+    },
+    {
+      "word": "PINE",
+      "connection": "Pineapple",
+      "highlight": "apple"
+    },
+    {
+      "word": "EYE",
+      "connection": "Apple of my eye",
+      "highlight": "Apple"
+    },
+    {
+      "word": "PIE",
+      "connection": "Apple pie",
+      "highlight": "Apple"
+    }
+  ],
+  "question": "How many clues did you need?",
+  "cta": "Follow for a new puzzle every day"
+}

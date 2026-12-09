@@ -1,0 +1,176 @@
+{
+  "templateVersion": "2026-08-07-v7-instagram-trials",
+  "postDate": "2026-12-13",
+  "sourceDate": "2026-12-12",
+  "threadNumber": 300,
+  "answer": "POCKET",
+  "clues": [
+    {
+      "word": "PICK",
+      "connection": "Pickpocket"
+    },
+    {
+      "word": "AIR",
+      "connection": "Air pocket"
+    },
+    {
+      "word": "DEEP",
+      "connection": "Deep pockets"
+    },
+    {
+      "word": "POOL",
+      "connection": "Pool pocket"
+    },
+    {
+      "word": "WATCH",
+      "connection": "Pocket watch"
+    }
+  ],
+  "caption": "Thread #300 🧵\n\nOne hidden word makes a word or phrase with each of the five clues.\n\nStart with PICK. Swipe when you need another clue.\n\nHow many clues did you need?",
+  "altText": [
+    "Daily Thread #300. Clues revealed: PICK. Find the word connecting all five clues.",
+    "Daily Thread #300. Clues revealed: PICK, AIR. Find the word connecting all five clues.",
+    "Daily Thread #300. Clues revealed: PICK, AIR, DEEP. Find the word connecting all five clues.",
+    "Daily Thread #300. Clues revealed: PICK, AIR, DEEP, POOL. Find the word connecting all five clues.",
+    "Daily Thread #300. Clues revealed: PICK, AIR, DEEP, POOL, WATCH. Find the word connecting all five clues.",
+    "Daily Thread #300 answer: POCKET. Connections: Pickpocket, Air pocket, Deep pockets, Pool pocket, Pocket watch.",
+    "Daily Thread. One word, five clues, every day. Play free on iPhone through the link in bio."
+  ],
+  "reelCaption": "Could you connect all five? 🧵\n\nPICK was clue one. How many clues did you need?\n\nComment 1–5. No spoilers 🤫\n\nPlay today’s Daily Thread free on iPhone. Link in bio.\n\n#DailyThread #WordGame #WordPuzzle #BrainTeaser",
+  "reelAltText": "Daily Thread #300 word-puzzle Reel. The clues PICK, AIR, DEEP, POOL, WATCH appear one every five seconds. The answer POCKET makes: Pickpocket, Air pocket, Deep pockets, Pool pocket, Pocket watch.",
+  "reel": {
+    "threadNumber": 300,
+    "mode": "phrase",
+    "answer": "POCKET",
+    "answerNarrationStartMs": 26600,
+    "clues": [
+      {
+        "word": "PICK",
+        "connection": "Pickpocket",
+        "highlight": "pocket"
+      },
+      {
+        "word": "AIR",
+        "connection": "Air pocket",
+        "highlight": "pocket"
+      },
+      {
+        "word": "DEEP",
+        "connection": "Deep pockets",
+        "highlight": "pocket"
+      },
+      {
+        "word": "POOL",
+        "connection": "Pool pocket",
+        "highlight": "pocket"
+      },
+      {
+        "word": "WATCH",
+        "connection": "Pocket watch",
+        "highlight": "Pocket"
+      }
+    ]
+  },
+  "tiktokCaption": "Could you get it from clue one? 🧵\n\nComment the number of clues you needed: 1–5. No spoilers 🤫\n\nFollow for a new word puzzle every day.\n\n#DailyThreadToday #WordGame #WordPuzzle #BrainTeaser",
+  "tiktokReel": {
+    "threadNumber": 300,
+    "mode": "phrase",
+    "answer": "POCKET",
+    "answerNarrationStartMs": 26600,
+    "clues": [
+      {
+        "word": "PICK",
+        "connection": "Pickpocket",
+        "highlight": "pocket"
+      },
+      {
+        "word": "AIR",
+        "connection": "Air pocket",
+        "highlight": "pocket"
+      },
+      {
+        "word": "DEEP",
+        "connection": "Deep pockets",
+        "highlight": "pocket"
+      },
+      {
+        "word": "POOL",
+        "connection": "Pool pocket",
+        "highlight": "pocket"
+      },
+      {
+        "word": "WATCH",
+        "connection": "Pocket watch",
+        "highlight": "Pocket"
+      }
+    ],
+    "question": "How many clues did you need?",
+    "cta": "Follow for a new puzzle every day"
+  },
+  "instagramTrial": null,
+  "tiktokGrowth": {
+    "sourceDate": "2026-06-17",
+    "threadNumber": 122,
+    "answer": "APPLE",
+    "clues": [
+      {
+        "word": "ADAM",
+        "connection": "Adam's apple"
+      },
+      {
+        "word": "BIG",
+        "connection": "Big Apple (New York)"
+      },
+      {
+        "word": "PINE",
+        "connection": "Pineapple"
+      },
+      {
+        "word": "EYE",
+        "connection": "Apple of my eye"
+      },
+      {
+        "word": "PIE",
+        "connection": "Apple pie"
+      }
+    ],
+    "format": "video",
+    "caption": "Thread #122 🧵\n\nCan you connect all five words? 🧵\n\nComment the number of clues you needed: 1–5. No spoilers 🤫\n\nFollow for a new word puzzle every day.\n\n#DailyThreadArchive #WordGame #WordPuzzle #BrainTeaser",
+    "reel": {
+      "threadNumber": 122,
+      "mode": "phrase",
+      "answer": "APPLE",
+      "answerNarrationStartMs": 26600,
+      "clues": [
+        {
+          "word": "ADAM",
+          "connection": "Adam's apple",
+          "highlight": "apple"
+        },
+        {
+          "word": "BIG",
+          "connection": "Big Apple (New York)",
+          "highlight": "Apple"
+        },
+        {
+          "word": "PINE",
+          "connection": "Pineapple",
+          "highlight": "apple"
+        },
+        {
+          "word": "EYE",
+          "connection": "Apple of my eye",
+          "highlight": "Apple"
+        },
+        {
+          "word": "PIE",
+          "connection": "Apple pie",
+          "highlight": "Apple"
+        }
+      ],
+      "question": "How many clues did you need?",
+      "cta": "Follow for a new puzzle every day"
+    }
+  },
+  "generatedAt": "2026-12-09T02:03:18.115Z"
+}

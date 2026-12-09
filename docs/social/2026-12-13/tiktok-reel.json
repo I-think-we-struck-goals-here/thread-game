@@ -1,0 +1,35 @@
+{
+  "threadNumber": 300,
+  "mode": "phrase",
+  "answer": "POCKET",
+  "answerNarrationStartMs": 26600,
+  "clues": [
+    {
+      "word": "PICK",
+      "connection": "Pickpocket",
+      "highlight": "pocket"
+    },
+    {
+      "word": "AIR",
+      "connection": "Air pocket",
+      "highlight": "pocket"
+    },
+    {
+      "word": "DEEP",
+      "connection": "Deep pockets",
+      "highlight": "pocket"
+    },
+    {
+      "word": "POOL",
+      "connection": "Pool pocket",
+      "highlight": "pocket"
+    },
+    {
+      "word": "WATCH",
+      "connection": "Pocket watch",
+      "highlight": "Pocket"
+    }
+  ],
+  "question": "How many clues did you need?",
+  "cta": "Follow for a new puzzle every day"
+}
