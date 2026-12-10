@@ -1,0 +1,28 @@
+{
+  "threadNumber": 301,
+  "mode": "join",
+  "answer": "BLACK",
+  "answerNarrationStartMs": 26600,
+  "clues": [
+    {
+      "word": "SMITH",
+      "connection": "Blacksmith"
+    },
+    {
+      "word": "MARKET",
+      "connection": "Black market"
+    },
+    {
+      "word": "SHEEP",
+      "connection": "Black sheep"
+    },
+    {
+      "word": "OUT",
+      "connection": "Blackout"
+    },
+    {
+      "word": "BIRD",
+      "connection": "Blackbird"
+    }
+  ]
+}

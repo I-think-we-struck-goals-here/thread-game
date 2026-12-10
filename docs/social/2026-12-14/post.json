@@ -1,0 +1,166 @@
+{
+  "templateVersion": "2026-08-07-v7-instagram-trials",
+  "postDate": "2026-12-14",
+  "sourceDate": "2026-12-13",
+  "threadNumber": 301,
+  "answer": "BLACK",
+  "clues": [
+    {
+      "word": "SMITH",
+      "connection": "Blacksmith"
+    },
+    {
+      "word": "MARKET",
+      "connection": "Black market"
+    },
+    {
+      "word": "SHEEP",
+      "connection": "Black sheep"
+    },
+    {
+      "word": "OUT",
+      "connection": "Blackout"
+    },
+    {
+      "word": "BIRD",
+      "connection": "Blackbird"
+    }
+  ],
+  "caption": "Thread #301 🧵\n\nOne hidden word makes a word or phrase with each of the five clues.\n\nStart with SMITH. Swipe when you need another clue.\n\nHow many clues did you need?",
+  "altText": [
+    "Daily Thread #301. Clues revealed: SMITH. Find the word connecting all five clues.",
+    "Daily Thread #301. Clues revealed: SMITH, MARKET. Find the word connecting all five clues.",
+    "Daily Thread #301. Clues revealed: SMITH, MARKET, SHEEP. Find the word connecting all five clues.",
+    "Daily Thread #301. Clues revealed: SMITH, MARKET, SHEEP, OUT. Find the word connecting all five clues.",
+    "Daily Thread #301. Clues revealed: SMITH, MARKET, SHEEP, OUT, BIRD. Find the word connecting all five clues.",
+    "Daily Thread #301 answer: BLACK. Connections: Blacksmith, Black market, Black sheep, Blackout, Blackbird.",
+    "Daily Thread. One word, five clues, every day. Play free on iPhone through the link in bio."
+  ],
+  "reelCaption": "Could you connect all five? 🧵\n\nSMITH was clue one. How many clues did you need?\n\nComment 1–5. No spoilers 🤫\n\nPlay today’s Daily Thread free on iPhone. Link in bio.\n\n#DailyThread #WordGame #WordPuzzle #BrainTeaser",
+  "reelAltText": "Daily Thread #301 word-puzzle Reel. The clues SMITH, MARKET, SHEEP, OUT, BIRD appear one every five seconds. The answer BLACK makes: Blacksmith, Black market, Black sheep, Blackout, Blackbird.",
+  "reel": {
+    "threadNumber": 301,
+    "mode": "join",
+    "answer": "BLACK",
+    "answerNarrationStartMs": 26600,
+    "clues": [
+      {
+        "word": "SMITH",
+        "connection": "Blacksmith"
+      },
+      {
+        "word": "MARKET",
+        "connection": "Black market"
+      },
+      {
+        "word": "SHEEP",
+        "connection": "Black sheep"
+      },
+      {
+        "word": "OUT",
+        "connection": "Blackout"
+      },
+      {
+        "word": "BIRD",
+        "connection": "Blackbird"
+      }
+    ]
+  },
+  "tiktokCaption": "Could you get it from clue one? 🧵\n\nComment the number of clues you needed: 1–5. No spoilers 🤫\n\nFollow for a new word puzzle every day.\n\n#DailyThreadToday #WordGame #WordPuzzle #BrainTeaser",
+  "tiktokReel": {
+    "threadNumber": 301,
+    "mode": "join",
+    "answer": "BLACK",
+    "answerNarrationStartMs": 26600,
+    "clues": [
+      {
+        "word": "SMITH",
+        "connection": "Blacksmith"
+      },
+      {
+        "word": "MARKET",
+        "connection": "Black market"
+      },
+      {
+        "word": "SHEEP",
+        "connection": "Black sheep"
+      },
+      {
+        "word": "OUT",
+        "connection": "Blackout"
+      },
+      {
+        "word": "BIRD",
+        "connection": "Blackbird"
+      }
+    ],
+    "question": "How many clues did you need?",
+    "cta": "Follow for a new puzzle every day"
+  },
+  "instagramTrial": null,
+  "tiktokGrowth": {
+    "sourceDate": "2026-06-18",
+    "threadNumber": 123,
+    "answer": "STAR",
+    "clues": [
+      {
+        "word": "ALL",
+        "connection": "All-star"
+      },
+      {
+        "word": "SHOOTING",
+        "connection": "Shooting star"
+      },
+      {
+        "word": "FISH",
+        "connection": "Starfish"
+      },
+      {
+        "word": "WARS",
+        "connection": "Star Wars"
+      },
+      {
+        "word": "NIGHT",
+        "connection": "Starry night"
+      }
+    ],
+    "format": "video",
+    "caption": "Thread #123 🧵\n\nCan you connect all five words? 🧵\n\nComment the number of clues you needed: 1–5. No spoilers 🤫\n\nFollow for a new word puzzle every day.\n\n#DailyThreadArchive #WordGame #WordPuzzle #BrainTeaser",
+    "reel": {
+      "threadNumber": 123,
+      "mode": "phrase",
+      "answer": "STAR",
+      "answerNarrationStartMs": 26600,
+      "clues": [
+        {
+          "word": "ALL",
+          "connection": "All-star",
+          "highlight": "star"
+        },
+        {
+          "word": "SHOOTING",
+          "connection": "Shooting star",
+          "highlight": "star"
+        },
+        {
+          "word": "FISH",
+          "connection": "Starfish",
+          "highlight": "Star"
+        },
+        {
+          "word": "WARS",
+          "connection": "Star Wars",
+          "highlight": "Star"
+        },
+        {
+          "word": "NIGHT",
+          "connection": "Starry night",
+          "highlight": "Star"
+        }
+      ],
+      "question": "How many clues did you need?",
+      "cta": "Follow for a new puzzle every day"
+    }
+  },
+  "generatedAt": "2026-12-10T01:43:26.643Z"
+}
