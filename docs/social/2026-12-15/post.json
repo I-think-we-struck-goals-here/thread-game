@@ -1,0 +1,141 @@
+{
+  "templateVersion": "2026-08-07-v7-instagram-trials",
+  "postDate": "2026-12-15",
+  "sourceDate": "2026-12-14",
+  "threadNumber": 302,
+  "answer": "RUN",
+  "clues": [
+    {
+      "word": "LONG",
+      "connection": "In the long run"
+    },
+    {
+      "word": "WAY",
+      "connection": "Runway"
+    },
+    {
+      "word": "HOME",
+      "connection": "Home run"
+    },
+    {
+      "word": "DOWN",
+      "connection": "Run-down"
+    },
+    {
+      "word": "OUT",
+      "connection": "Run out"
+    }
+  ],
+  "caption": "Thread #302 🧵\n\nOne hidden word makes a word or phrase with each of the five clues.\n\nStart with LONG. Swipe when you need another clue.\n\nHow many clues did you need?",
+  "altText": [
+    "Daily Thread #302. Clues revealed: LONG. Find the word connecting all five clues.",
+    "Daily Thread #302. Clues revealed: LONG, WAY. Find the word connecting all five clues.",
+    "Daily Thread #302. Clues revealed: LONG, WAY, HOME. Find the word connecting all five clues.",
+    "Daily Thread #302. Clues revealed: LONG, WAY, HOME, DOWN. Find the word connecting all five clues.",
+    "Daily Thread #302. Clues revealed: LONG, WAY, HOME, DOWN, OUT. Find the word connecting all five clues.",
+    "Daily Thread #302 answer: RUN. Connections: In the long run, Runway, Home run, Run-down, Run out.",
+    "Daily Thread. One word, five clues, every day. Play free on iPhone through the link in bio."
+  ],
+  "reelCaption": "Could you connect all five? 🧵\n\nLONG was clue one. How many clues did you need?\n\nComment 1–5. No spoilers 🤫\n\nPlay today’s Daily Thread free on iPhone. Link in bio.\n\n#DailyThread #WordGame #WordPuzzle #BrainTeaser",
+  "reelAltText": "Daily Thread #302 word-puzzle Reel. The clues LONG, WAY, HOME, DOWN, OUT appear one every five seconds. The answer RUN makes: In the long run, Runway, Home run, Run-down, Run out.",
+  "reel": {
+    "threadNumber": 302,
+    "mode": "phrase",
+    "answer": "RUN",
+    "answerNarrationStartMs": 26600,
+    "clues": [
+      {
+        "word": "LONG",
+        "connection": "In the long run",
+        "highlight": "run"
+      },
+      {
+        "word": "WAY",
+        "connection": "Runway",
+        "highlight": "Run"
+      },
+      {
+        "word": "HOME",
+        "connection": "Home run",
+        "highlight": "run"
+      },
+      {
+        "word": "DOWN",
+        "connection": "Run-down",
+        "highlight": "Run"
+      },
+      {
+        "word": "OUT",
+        "connection": "Run out",
+        "highlight": "Run"
+      }
+    ]
+  },
+  "tiktokCaption": "Could you get it from clue one? 🧵\n\nComment the number of clues you needed: 1–5. No spoilers 🤫\n\nFollow for a new word puzzle every day.\n\n#DailyThreadToday #WordGame #WordPuzzle #BrainTeaser",
+  "tiktokReel": {
+    "threadNumber": 302,
+    "mode": "phrase",
+    "answer": "RUN",
+    "answerNarrationStartMs": 26600,
+    "clues": [
+      {
+        "word": "LONG",
+        "connection": "In the long run",
+        "highlight": "run"
+      },
+      {
+        "word": "WAY",
+        "connection": "Runway",
+        "highlight": "Run"
+      },
+      {
+        "word": "HOME",
+        "connection": "Home run",
+        "highlight": "run"
+      },
+      {
+        "word": "DOWN",
+        "connection": "Run-down",
+        "highlight": "Run"
+      },
+      {
+        "word": "OUT",
+        "connection": "Run out",
+        "highlight": "Run"
+      }
+    ],
+    "question": "How many clues did you need?",
+    "cta": "Follow for a new puzzle every day"
+  },
+  "instagramTrial": null,
+  "tiktokGrowth": {
+    "sourceDate": "2026-06-19",
+    "threadNumber": 124,
+    "answer": "TOWER",
+    "clues": [
+      {
+        "word": "IVORY",
+        "connection": "Ivory tower"
+      },
+      {
+        "word": "EIFFEL",
+        "connection": "Eiffel Tower"
+      },
+      {
+        "word": "CONTROL",
+        "connection": "Control tower"
+      },
+      {
+        "word": "CLOCK",
+        "connection": "Clock tower"
+      },
+      {
+        "word": "WATER",
+        "connection": "Water tower"
+      }
+    ],
+    "format": "photo",
+    "caption": "Thread #124 🧵\n\nSwipe one clue at a time. Stop as soon as you find the connection. 🧵\n\nComment the number of clues you needed: 1–5. No spoilers 🤫\n\nFollow for a new word puzzle every day.\n\n#DailyThreadArchive #WordGame #WordPuzzle #BrainTeaser"
+  },
+  "generatedAt": "2026-12-11T04:43:03.027Z"
+}
