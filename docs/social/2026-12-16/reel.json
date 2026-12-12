@@ -1,0 +1,33 @@
+{
+  "threadNumber": 303,
+  "mode": "phrase",
+  "answer": "SNAKE",
+  "answerNarrationStartMs": 26600,
+  "clues": [
+    {
+      "word": "RATTLE",
+      "connection": "Rattlesnake",
+      "highlight": "snake"
+    },
+    {
+      "word": "GRASS",
+      "connection": "Snake in the grass",
+      "highlight": "Snake"
+    },
+    {
+      "word": "CHARMER",
+      "connection": "Snake charmer",
+      "highlight": "Snake"
+    },
+    {
+      "word": "LADDER",
+      "connection": "Snakes and ladders",
+      "highlight": "Snake"
+    },
+    {
+      "word": "BITE",
+      "connection": "Snake bite",
+      "highlight": "Snake"
+    }
+  ]
+}
