@@ -1,0 +1,35 @@
+{
+  "threadNumber": 128,
+  "mode": "phrase",
+  "answer": "SIGN",
+  "answerNarrationStartMs": 26600,
+  "clues": [
+    {
+      "word": "VITAL",
+      "connection": "Vital signs",
+      "highlight": "sign"
+    },
+    {
+      "word": "CALL",
+      "connection": "Call sign",
+      "highlight": "sign"
+    },
+    {
+      "word": "ROAD",
+      "connection": "Road sign",
+      "highlight": "sign"
+    },
+    {
+      "word": "STAR",
+      "connection": "Star sign",
+      "highlight": "sign"
+    },
+    {
+      "word": "STOP",
+      "connection": "Stop sign",
+      "highlight": "sign"
+    }
+  ],
+  "question": "How many clues did you need?",
+  "cta": "Follow for a new puzzle every day"
+}

@@ -1,0 +1,33 @@
+{
+  "threadNumber": 306,
+  "mode": "phrase",
+  "answer": "FOOT",
+  "answerNarrationStartMs": 26600,
+  "clues": [
+    {
+      "word": "CARBON",
+      "connection": "Carbon footprint",
+      "highlight": "foot"
+    },
+    {
+      "word": "NOTE",
+      "connection": "Footnote",
+      "highlight": "Foot"
+    },
+    {
+      "word": "LOOSE",
+      "connection": "Footloose",
+      "highlight": "Foot"
+    },
+    {
+      "word": "BARE",
+      "connection": "Barefoot",
+      "highlight": "foot"
+    },
+    {
+      "word": "PRINT",
+      "connection": "Footprint",
+      "highlight": "Foot"
+    }
+  ]
+}
