@@ -1,0 +1,28 @@
+{
+  "threadNumber": 307,
+  "mode": "join",
+  "answer": "POST",
+  "answerNarrationStartMs": 26600,
+  "clues": [
+    {
+      "word": "OUT",
+      "connection": "Outpost"
+    },
+    {
+      "word": "LAMP",
+      "connection": "Lamppost"
+    },
+    {
+      "word": "SIGN",
+      "connection": "Signpost"
+    },
+    {
+      "word": "CARD",
+      "connection": "Postcard"
+    },
+    {
+      "word": "BOX",
+      "connection": "Post box"
+    }
+  ]
+}

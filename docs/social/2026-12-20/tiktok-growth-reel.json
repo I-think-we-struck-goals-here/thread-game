@@ -1,0 +1,30 @@
+{
+  "threadNumber": 129,
+  "mode": "join",
+  "answer": "BLUE",
+  "answerNarrationStartMs": 26600,
+  "clues": [
+    {
+      "word": "PRINT",
+      "connection": "Blueprint"
+    },
+    {
+      "word": "COLLAR",
+      "connection": "Blue collar"
+    },
+    {
+      "word": "CHIP",
+      "connection": "Blue chip"
+    },
+    {
+      "word": "TOOTH",
+      "connection": "Bluetooth"
+    },
+    {
+      "word": "SKY",
+      "connection": "Blue sky"
+    }
+  ],
+  "question": "How many clues did you need?",
+  "cta": "Follow for a new puzzle every day"
+}
