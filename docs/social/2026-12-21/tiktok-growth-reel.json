@@ -1,0 +1,35 @@
+{
+  "threadNumber": 130,
+  "mode": "phrase",
+  "answer": "PRESS",
+  "answerNarrationStartMs": 26600,
+  "clues": [
+    {
+      "word": "BUTTON",
+      "connection": "Press a button",
+      "highlight": "Press"
+    },
+    {
+      "word": "IRON",
+      "connection": "Iron press",
+      "highlight": "press"
+    },
+    {
+      "word": "DRILL",
+      "connection": "Drill press",
+      "highlight": "press"
+    },
+    {
+      "word": "FLOWER",
+      "connection": "Pressed flower",
+      "highlight": "Press"
+    },
+    {
+      "word": "CONFERENCE",
+      "connection": "Press conference",
+      "highlight": "Press"
+    }
+  ],
+  "question": "How many clues did you need?",
+  "cta": "Follow for a new puzzle every day"
+}

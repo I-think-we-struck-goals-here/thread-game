@@ -1,0 +1,176 @@
+{
+  "templateVersion": "2026-08-07-v7-instagram-trials",
+  "postDate": "2026-12-21",
+  "sourceDate": "2026-12-20",
+  "threadNumber": 308,
+  "answer": "CLEAR",
+  "clues": [
+    {
+      "word": "COAST",
+      "connection": "Coast is clear"
+    },
+    {
+      "word": "CRYSTAL",
+      "connection": "Crystal clear"
+    },
+    {
+      "word": "CUT",
+      "connection": "Clear-cut"
+    },
+    {
+      "word": "HEAD",
+      "connection": "Clear-headed"
+    },
+    {
+      "word": "SKY",
+      "connection": "Clear sky"
+    }
+  ],
+  "caption": "Thread #308 🧵\n\nOne hidden word makes a word or phrase with each of the five clues.\n\nStart with COAST. Swipe when you need another clue.\n\nHow many clues did you need?",
+  "altText": [
+    "Daily Thread #308. Clues revealed: COAST. Find the word connecting all five clues.",
+    "Daily Thread #308. Clues revealed: COAST, CRYSTAL. Find the word connecting all five clues.",
+    "Daily Thread #308. Clues revealed: COAST, CRYSTAL, CUT. Find the word connecting all five clues.",
+    "Daily Thread #308. Clues revealed: COAST, CRYSTAL, CUT, HEAD. Find the word connecting all five clues.",
+    "Daily Thread #308. Clues revealed: COAST, CRYSTAL, CUT, HEAD, SKY. Find the word connecting all five clues.",
+    "Daily Thread #308 answer: CLEAR. Connections: Coast is clear, Crystal clear, Clear-cut, Clear-headed, Clear sky.",
+    "Daily Thread. One word, five clues, every day. Play free on iPhone through the link in bio."
+  ],
+  "reelCaption": "Could you connect all five? 🧵\n\nCOAST was clue one. How many clues did you need?\n\nComment 1–5. No spoilers 🤫\n\nPlay today’s Daily Thread free on iPhone. Link in bio.\n\n#DailyThread #WordGame #WordPuzzle #BrainTeaser",
+  "reelAltText": "Daily Thread #308 word-puzzle Reel. The clues COAST, CRYSTAL, CUT, HEAD, SKY appear one every five seconds. The answer CLEAR makes: Coast is clear, Crystal clear, Clear-cut, Clear-headed, Clear sky.",
+  "reel": {
+    "threadNumber": 308,
+    "mode": "phrase",
+    "answer": "CLEAR",
+    "answerNarrationStartMs": 26600,
+    "clues": [
+      {
+        "word": "COAST",
+        "connection": "Coast is clear",
+        "highlight": "clear"
+      },
+      {
+        "word": "CRYSTAL",
+        "connection": "Crystal clear",
+        "highlight": "clear"
+      },
+      {
+        "word": "CUT",
+        "connection": "Clear-cut",
+        "highlight": "Clear"
+      },
+      {
+        "word": "HEAD",
+        "connection": "Clear-headed",
+        "highlight": "Clear"
+      },
+      {
+        "word": "SKY",
+        "connection": "Clear sky",
+        "highlight": "Clear"
+      }
+    ]
+  },
+  "tiktokCaption": "Could you get it from clue one? 🧵\n\nComment the number of clues you needed: 1–5. No spoilers 🤫\n\nFollow for a new word puzzle every day.\n\n#DailyThreadToday #WordGame #WordPuzzle #BrainTeaser",
+  "tiktokReel": {
+    "threadNumber": 308,
+    "mode": "phrase",
+    "answer": "CLEAR",
+    "answerNarrationStartMs": 26600,
+    "clues": [
+      {
+        "word": "COAST",
+        "connection": "Coast is clear",
+        "highlight": "clear"
+      },
+      {
+        "word": "CRYSTAL",
+        "connection": "Crystal clear",
+        "highlight": "clear"
+      },
+      {
+        "word": "CUT",
+        "connection": "Clear-cut",
+        "highlight": "Clear"
+      },
+      {
+        "word": "HEAD",
+        "connection": "Clear-headed",
+        "highlight": "Clear"
+      },
+      {
+        "word": "SKY",
+        "connection": "Clear sky",
+        "highlight": "Clear"
+      }
+    ],
+    "question": "How many clues did you need?",
+    "cta": "Follow for a new puzzle every day"
+  },
+  "instagramTrial": null,
+  "tiktokGrowth": {
+    "sourceDate": "2026-06-25",
+    "threadNumber": 130,
+    "answer": "PRESS",
+    "clues": [
+      {
+        "word": "BUTTON",
+        "connection": "Press a button"
+      },
+      {
+        "word": "IRON",
+        "connection": "Iron press"
+      },
+      {
+        "word": "DRILL",
+        "connection": "Drill press"
+      },
+      {
+        "word": "FLOWER",
+        "connection": "Pressed flower"
+      },
+      {
+        "word": "CONFERENCE",
+        "connection": "Press conference"
+      }
+    ],
+    "format": "video",
+    "caption": "Thread #130 🧵\n\nCan you connect all five words? 🧵\n\nComment the number of clues you needed: 1–5. No spoilers 🤫\n\nFollow for a new word puzzle every day.\n\n#DailyThreadArchive #WordGame #WordPuzzle #BrainTeaser",
+    "reel": {
+      "threadNumber": 130,
+      "mode": "phrase",
+      "answer": "PRESS",
+      "answerNarrationStartMs": 26600,
+      "clues": [
+        {
+          "word": "BUTTON",
+          "connection": "Press a button",
+          "highlight": "Press"
+        },
+        {
+          "word": "IRON",
+          "connection": "Iron press",
+          "highlight": "press"
+        },
+        {
+          "word": "DRILL",
+          "connection": "Drill press",
+          "highlight": "press"
+        },
+        {
+          "word": "FLOWER",
+          "connection": "Pressed flower",
+          "highlight": "Press"
+        },
+        {
+          "word": "CONFERENCE",
+          "connection": "Press conference",
+          "highlight": "Press"
+        }
+      ],
+      "question": "How many clues did you need?",
+      "cta": "Follow for a new puzzle every day"
+    }
+  },
+  "generatedAt": "2026-12-17T17:19:50.590Z"
+}
