@@ -1,0 +1,30 @@
+{
+  "threadNumber": 132,
+  "mode": "join",
+  "answer": "PATCH",
+  "answerNarrationStartMs": 26600,
+  "clues": [
+    {
+      "word": "ROUGH",
+      "connection": "Rough patch"
+    },
+    {
+      "word": "EYE",
+      "connection": "Eye patch"
+    },
+    {
+      "word": "NICOTINE",
+      "connection": "Nicotine patch"
+    },
+    {
+      "word": "CABBAGE",
+      "connection": "Cabbage patch"
+    },
+    {
+      "word": "PUMPKIN",
+      "connection": "Pumpkin patch"
+    }
+  ],
+  "question": "How many clues did you need?",
+  "cta": "Follow for a new puzzle every day"
+}

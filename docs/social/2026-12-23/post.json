@@ -1,0 +1,161 @@
+{
+  "templateVersion": "2026-08-07-v7-instagram-trials",
+  "postDate": "2026-12-23",
+  "sourceDate": "2026-12-22",
+  "threadNumber": 310,
+  "answer": "TRIP",
+  "clues": [
+    {
+      "word": "GUILT",
+      "connection": "Guilt trip"
+    },
+    {
+      "word": "EGO",
+      "connection": "Ego trip"
+    },
+    {
+      "word": "ROAD",
+      "connection": "Road trip"
+    },
+    {
+      "word": "ROUND",
+      "connection": "Round trip"
+    },
+    {
+      "word": "FIELD",
+      "connection": "Field trip"
+    }
+  ],
+  "caption": "Thread #310 🧵\n\nOne hidden word makes a word or phrase with each of the five clues.\n\nStart with GUILT. Swipe when you need another clue.\n\nHow many clues did you need?",
+  "altText": [
+    "Daily Thread #310. Clues revealed: GUILT. Find the word connecting all five clues.",
+    "Daily Thread #310. Clues revealed: GUILT, EGO. Find the word connecting all five clues.",
+    "Daily Thread #310. Clues revealed: GUILT, EGO, ROAD. Find the word connecting all five clues.",
+    "Daily Thread #310. Clues revealed: GUILT, EGO, ROAD, ROUND. Find the word connecting all five clues.",
+    "Daily Thread #310. Clues revealed: GUILT, EGO, ROAD, ROUND, FIELD. Find the word connecting all five clues.",
+    "Daily Thread #310 answer: TRIP. Connections: Guilt trip, Ego trip, Road trip, Round trip, Field trip.",
+    "Daily Thread. One word, five clues, every day. Play free on iPhone through the link in bio."
+  ],
+  "reelCaption": "Could you connect all five? 🧵\n\nGUILT was clue one. How many clues did you need?\n\nComment 1–5. No spoilers 🤫\n\nPlay today’s Daily Thread free on iPhone. Link in bio.\n\n#DailyThread #WordGame #WordPuzzle #BrainTeaser",
+  "reelAltText": "Daily Thread #310 word-puzzle Reel. The clues GUILT, EGO, ROAD, ROUND, FIELD appear one every five seconds. The answer TRIP makes: Guilt trip, Ego trip, Road trip, Round trip, Field trip.",
+  "reel": {
+    "threadNumber": 310,
+    "mode": "join",
+    "answer": "TRIP",
+    "answerNarrationStartMs": 26600,
+    "clues": [
+      {
+        "word": "GUILT",
+        "connection": "Guilt trip"
+      },
+      {
+        "word": "EGO",
+        "connection": "Ego trip"
+      },
+      {
+        "word": "ROAD",
+        "connection": "Road trip"
+      },
+      {
+        "word": "ROUND",
+        "connection": "Round trip"
+      },
+      {
+        "word": "FIELD",
+        "connection": "Field trip"
+      }
+    ]
+  },
+  "tiktokCaption": "Could you get it from clue one? 🧵\n\nComment the number of clues you needed: 1–5. No spoilers 🤫\n\nFollow for a new word puzzle every day.\n\n#DailyThreadToday #WordGame #WordPuzzle #BrainTeaser",
+  "tiktokReel": {
+    "threadNumber": 310,
+    "mode": "join",
+    "answer": "TRIP",
+    "answerNarrationStartMs": 26600,
+    "clues": [
+      {
+        "word": "GUILT",
+        "connection": "Guilt trip"
+      },
+      {
+        "word": "EGO",
+        "connection": "Ego trip"
+      },
+      {
+        "word": "ROAD",
+        "connection": "Road trip"
+      },
+      {
+        "word": "ROUND",
+        "connection": "Round trip"
+      },
+      {
+        "word": "FIELD",
+        "connection": "Field trip"
+      }
+    ],
+    "question": "How many clues did you need?",
+    "cta": "Follow for a new puzzle every day"
+  },
+  "instagramTrial": null,
+  "tiktokGrowth": {
+    "sourceDate": "2026-06-27",
+    "threadNumber": 132,
+    "answer": "PATCH",
+    "clues": [
+      {
+        "word": "ROUGH",
+        "connection": "Rough patch"
+      },
+      {
+        "word": "EYE",
+        "connection": "Eye patch"
+      },
+      {
+        "word": "NICOTINE",
+        "connection": "Nicotine patch"
+      },
+      {
+        "word": "CABBAGE",
+        "connection": "Cabbage patch"
+      },
+      {
+        "word": "PUMPKIN",
+        "connection": "Pumpkin patch"
+      }
+    ],
+    "format": "video",
+    "caption": "Thread #132 🧵\n\nCan you connect all five words? 🧵\n\nComment the number of clues you needed: 1–5. No spoilers 🤫\n\nFollow for a new word puzzle every day.\n\n#DailyThreadArchive #WordGame #WordPuzzle #BrainTeaser",
+    "reel": {
+      "threadNumber": 132,
+      "mode": "join",
+      "answer": "PATCH",
+      "answerNarrationStartMs": 26600,
+      "clues": [
+        {
+          "word": "ROUGH",
+          "connection": "Rough patch"
+        },
+        {
+          "word": "EYE",
+          "connection": "Eye patch"
+        },
+        {
+          "word": "NICOTINE",
+          "connection": "Nicotine patch"
+        },
+        {
+          "word": "CABBAGE",
+          "connection": "Cabbage patch"
+        },
+        {
+          "word": "PUMPKIN",
+          "connection": "Pumpkin patch"
+        }
+      ],
+      "question": "How many clues did you need?",
+      "cta": "Follow for a new puzzle every day"
+    }
+  },
+  "generatedAt": "2026-12-19T12:27:32.027Z"
+}
