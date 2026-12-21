@@ -1,0 +1,28 @@
+{
+  "threadNumber": 312,
+  "mode": "join",
+  "answer": "BELT",
+  "answerNarrationStartMs": 26600,
+  "clues": [
+    {
+      "word": "RUST",
+      "connection": "Rust Belt"
+    },
+    {
+      "word": "BIBLE",
+      "connection": "Bible Belt"
+    },
+    {
+      "word": "BLACK",
+      "connection": "Black belt"
+    },
+    {
+      "word": "SEAT",
+      "connection": "Seat belt"
+    },
+    {
+      "word": "BUCKLE",
+      "connection": "Belt buckle"
+    }
+  ]
+}
