@@ -1,0 +1,176 @@
+{
+  "templateVersion": "2026-08-07-v7-instagram-trials",
+  "postDate": "2026-12-26",
+  "sourceDate": "2026-12-25",
+  "threadNumber": 313,
+  "answer": "JAW",
+  "clues": [
+    {
+      "word": "BONE",
+      "connection": "Jawbone"
+    },
+    {
+      "word": "SLACK",
+      "connection": "Slack-jawed"
+    },
+    {
+      "word": "DROP",
+      "connection": "Jaw-dropping"
+    },
+    {
+      "word": "LOCK",
+      "connection": "Lockjaw"
+    },
+    {
+      "word": "SHARK",
+      "connection": "Jaws (the movie)"
+    }
+  ],
+  "caption": "Thread #313 🧵\n\nOne hidden word makes a word or phrase with each of the five clues.\n\nStart with BONE. Swipe when you need another clue.\n\nHow many clues did you need?",
+  "altText": [
+    "Daily Thread #313. Clues revealed: BONE. Find the word connecting all five clues.",
+    "Daily Thread #313. Clues revealed: BONE, SLACK. Find the word connecting all five clues.",
+    "Daily Thread #313. Clues revealed: BONE, SLACK, DROP. Find the word connecting all five clues.",
+    "Daily Thread #313. Clues revealed: BONE, SLACK, DROP, LOCK. Find the word connecting all five clues.",
+    "Daily Thread #313. Clues revealed: BONE, SLACK, DROP, LOCK, SHARK. Find the word connecting all five clues.",
+    "Daily Thread #313 answer: JAW. Connections: Jawbone, Slack-jawed, Jaw-dropping, Lockjaw, Jaws (the movie).",
+    "Daily Thread. One word, five clues, every day. Play free on iPhone through the link in bio."
+  ],
+  "reelCaption": "Could you connect all five? 🧵\n\nBONE was clue one. How many clues did you need?\n\nComment 1–5. No spoilers 🤫\n\nPlay today’s Daily Thread free on iPhone. Link in bio.\n\n#DailyThread #WordGame #WordPuzzle #BrainTeaser",
+  "reelAltText": "Daily Thread #313 word-puzzle Reel. The clues BONE, SLACK, DROP, LOCK, SHARK appear one every five seconds. The answer JAW makes: Jawbone, Slack-jawed, Jaw-dropping, Lockjaw, Jaws (the movie).",
+  "reel": {
+    "threadNumber": 313,
+    "mode": "phrase",
+    "answer": "JAW",
+    "answerNarrationStartMs": 26600,
+    "clues": [
+      {
+        "word": "BONE",
+        "connection": "Jawbone",
+        "highlight": "Jaw"
+      },
+      {
+        "word": "SLACK",
+        "connection": "Slack-jawed",
+        "highlight": "jaw"
+      },
+      {
+        "word": "DROP",
+        "connection": "Jaw-dropping",
+        "highlight": "Jaw"
+      },
+      {
+        "word": "LOCK",
+        "connection": "Lockjaw",
+        "highlight": "jaw"
+      },
+      {
+        "word": "SHARK",
+        "connection": "Jaws (the movie)",
+        "highlight": "Jaw"
+      }
+    ]
+  },
+  "tiktokCaption": "Could you get it from clue one? 🧵\n\nComment the number of clues you needed: 1–5. No spoilers 🤫\n\nFollow for a new word puzzle every day.\n\n#DailyThreadToday #WordGame #WordPuzzle #BrainTeaser",
+  "tiktokReel": {
+    "threadNumber": 313,
+    "mode": "phrase",
+    "answer": "JAW",
+    "answerNarrationStartMs": 26600,
+    "clues": [
+      {
+        "word": "BONE",
+        "connection": "Jawbone",
+        "highlight": "Jaw"
+      },
+      {
+        "word": "SLACK",
+        "connection": "Slack-jawed",
+        "highlight": "jaw"
+      },
+      {
+        "word": "DROP",
+        "connection": "Jaw-dropping",
+        "highlight": "Jaw"
+      },
+      {
+        "word": "LOCK",
+        "connection": "Lockjaw",
+        "highlight": "jaw"
+      },
+      {
+        "word": "SHARK",
+        "connection": "Jaws (the movie)",
+        "highlight": "Jaw"
+      }
+    ],
+    "question": "How many clues did you need?",
+    "cta": "Follow for a new puzzle every day"
+  },
+  "instagramTrial": null,
+  "tiktokGrowth": {
+    "sourceDate": "2026-06-30",
+    "threadNumber": 135,
+    "answer": "HEAD",
+    "clues": [
+      {
+        "word": "FIGURE",
+        "connection": "Figurehead"
+      },
+      {
+        "word": "NAIL",
+        "connection": "Hit the nail on the head"
+      },
+      {
+        "word": "QUARTERS",
+        "connection": "Headquarters"
+      },
+      {
+        "word": "LINE",
+        "connection": "Headline"
+      },
+      {
+        "word": "BED",
+        "connection": "Bed head"
+      }
+    ],
+    "format": "video",
+    "caption": "Thread #135 🧵\n\nCan you connect all five words? 🧵\n\nComment the number of clues you needed: 1–5. No spoilers 🤫\n\nFollow for a new word puzzle every day.\n\n#DailyThreadArchive #WordGame #WordPuzzle #BrainTeaser",
+    "reel": {
+      "threadNumber": 135,
+      "mode": "phrase",
+      "answer": "HEAD",
+      "answerNarrationStartMs": 26600,
+      "clues": [
+        {
+          "word": "FIGURE",
+          "connection": "Figurehead",
+          "highlight": "head"
+        },
+        {
+          "word": "NAIL",
+          "connection": "Hit the nail on the head",
+          "highlight": "head"
+        },
+        {
+          "word": "QUARTERS",
+          "connection": "Headquarters",
+          "highlight": "Head"
+        },
+        {
+          "word": "LINE",
+          "connection": "Headline",
+          "highlight": "Head"
+        },
+        {
+          "word": "BED",
+          "connection": "Bed head",
+          "highlight": "head"
+        }
+      ],
+      "question": "How many clues did you need?",
+      "cta": "Follow for a new puzzle every day"
+    }
+  },
+  "generatedAt": "2026-12-22T18:24:04.877Z"
+}

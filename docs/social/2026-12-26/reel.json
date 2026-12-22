@@ -1,0 +1,33 @@
+{
+  "threadNumber": 313,
+  "mode": "phrase",
+  "answer": "JAW",
+  "answerNarrationStartMs": 26600,
+  "clues": [
+    {
+      "word": "BONE",
+      "connection": "Jawbone",
+      "highlight": "Jaw"
+    },
+    {
+      "word": "SLACK",
+      "connection": "Slack-jawed",
+      "highlight": "jaw"
+    },
+    {
+      "word": "DROP",
+      "connection": "Jaw-dropping",
+      "highlight": "Jaw"
+    },
+    {
+      "word": "LOCK",
+      "connection": "Lockjaw",
+      "highlight": "jaw"
+    },
+    {
+      "word": "SHARK",
+      "connection": "Jaws (the movie)",
+      "highlight": "Jaw"
+    }
+  ]
+}

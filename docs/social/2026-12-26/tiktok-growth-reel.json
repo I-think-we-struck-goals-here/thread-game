@@ -1,0 +1,35 @@
+{
+  "threadNumber": 135,
+  "mode": "phrase",
+  "answer": "HEAD",
+  "answerNarrationStartMs": 26600,
+  "clues": [
+    {
+      "word": "FIGURE",
+      "connection": "Figurehead",
+      "highlight": "head"
+    },
+    {
+      "word": "NAIL",
+      "connection": "Hit the nail on the head",
+      "highlight": "head"
+    },
+    {
+      "word": "QUARTERS",
+      "connection": "Headquarters",
+      "highlight": "Head"
+    },
+    {
+      "word": "LINE",
+      "connection": "Headline",
+      "highlight": "Head"
+    },
+    {
+      "word": "BED",
+      "connection": "Bed head",
+      "highlight": "head"
+    }
+  ],
+  "question": "How many clues did you need?",
+  "cta": "Follow for a new puzzle every day"
+}
