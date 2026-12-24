@@ -1,0 +1,33 @@
+{
+  "threadNumber": 314,
+  "mode": "phrase",
+  "answer": "EDGE",
+  "answerNarrationStartMs": 26600,
+  "clues": [
+    {
+      "word": "CUTTING",
+      "connection": "Cutting edge",
+      "highlight": "edge"
+    },
+    {
+      "word": "RAZOR",
+      "connection": "Razor's edge",
+      "highlight": "edge"
+    },
+    {
+      "word": "WATER",
+      "connection": "Water's edge",
+      "highlight": "edge"
+    },
+    {
+      "word": "KNIFE",
+      "connection": "Knife edge",
+      "highlight": "edge"
+    },
+    {
+      "word": "CLIFF",
+      "connection": "Cliff edge",
+      "highlight": "edge"
+    }
+  ]
+}

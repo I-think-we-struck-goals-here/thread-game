@@ -1,0 +1,35 @@
+{
+  "threadNumber": 136,
+  "mode": "phrase",
+  "answer": "MAP",
+  "answerNarrationStartMs": 26600,
+  "clues": [
+    {
+      "word": "ROAD",
+      "connection": "Roadmap",
+      "highlight": "map"
+    },
+    {
+      "word": "OFF",
+      "connection": "Off the map",
+      "highlight": "map"
+    },
+    {
+      "word": "TREASURE",
+      "connection": "Treasure map",
+      "highlight": "map"
+    },
+    {
+      "word": "MIND",
+      "connection": "Mind map",
+      "highlight": "map"
+    },
+    {
+      "word": "WORLD",
+      "connection": "World map",
+      "highlight": "map"
+    }
+  ],
+  "question": "How many clues did you need?",
+  "cta": "Follow for a new puzzle every day"
+}

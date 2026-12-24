@@ -1,0 +1,171 @@
+{
+  "templateVersion": "2026-08-07-v7-instagram-trials",
+  "postDate": "2026-12-28",
+  "sourceDate": "2026-12-27",
+  "threadNumber": 315,
+  "answer": "SOFT",
+  "clues": [
+    {
+      "word": "WARE",
+      "connection": "Software"
+    },
+    {
+      "word": "SPOT",
+      "connection": "Soft spot"
+    },
+    {
+      "word": "BALL",
+      "connection": "Softball"
+    },
+    {
+      "word": "SPOKEN",
+      "connection": "Soft-spoken"
+    },
+    {
+      "word": "SERVE",
+      "connection": "Soft serve (ice cream)"
+    }
+  ],
+  "caption": "Thread #315 🧵\n\nOne hidden word makes a word or phrase with each of the five clues.\n\nStart with WARE. Swipe when you need another clue.\n\nHow many clues did you need?",
+  "altText": [
+    "Daily Thread #315. Clues revealed: WARE. Find the word connecting all five clues.",
+    "Daily Thread #315. Clues revealed: WARE, SPOT. Find the word connecting all five clues.",
+    "Daily Thread #315. Clues revealed: WARE, SPOT, BALL. Find the word connecting all five clues.",
+    "Daily Thread #315. Clues revealed: WARE, SPOT, BALL, SPOKEN. Find the word connecting all five clues.",
+    "Daily Thread #315. Clues revealed: WARE, SPOT, BALL, SPOKEN, SERVE. Find the word connecting all five clues.",
+    "Daily Thread #315 answer: SOFT. Connections: Software, Soft spot, Softball, Soft-spoken, Soft serve (ice cream).",
+    "Daily Thread. One word, five clues, every day. Play free on iPhone through the link in bio."
+  ],
+  "reelCaption": "Could you connect all five? 🧵\n\nWARE was clue one. How many clues did you need?\n\nComment 1–5. No spoilers 🤫\n\nPlay today’s Daily Thread free on iPhone. Link in bio.\n\n#DailyThread #WordGame #WordPuzzle #BrainTeaser",
+  "reelAltText": "Daily Thread #315 word-puzzle Reel. The clues WARE, SPOT, BALL, SPOKEN, SERVE appear one every five seconds. The answer SOFT makes: Software, Soft spot, Softball, Soft-spoken, Soft serve (ice cream).",
+  "reel": {
+    "threadNumber": 315,
+    "mode": "phrase",
+    "answer": "SOFT",
+    "answerNarrationStartMs": 26600,
+    "clues": [
+      {
+        "word": "WARE",
+        "connection": "Software",
+        "highlight": "Soft"
+      },
+      {
+        "word": "SPOT",
+        "connection": "Soft spot",
+        "highlight": "Soft"
+      },
+      {
+        "word": "BALL",
+        "connection": "Softball",
+        "highlight": "Soft"
+      },
+      {
+        "word": "SPOKEN",
+        "connection": "Soft-spoken",
+        "highlight": "Soft"
+      },
+      {
+        "word": "SERVE",
+        "connection": "Soft serve (ice cream)",
+        "highlight": "Soft"
+      }
+    ]
+  },
+  "tiktokCaption": "Could you get it from clue one? 🧵\n\nComment the number of clues you needed: 1–5. No spoilers 🤫\n\nFollow for a new word puzzle every day.\n\n#DailyThreadToday #WordGame #WordPuzzle #BrainTeaser",
+  "tiktokReel": {
+    "threadNumber": 315,
+    "mode": "phrase",
+    "answer": "SOFT",
+    "answerNarrationStartMs": 26600,
+    "clues": [
+      {
+        "word": "WARE",
+        "connection": "Software",
+        "highlight": "Soft"
+      },
+      {
+        "word": "SPOT",
+        "connection": "Soft spot",
+        "highlight": "Soft"
+      },
+      {
+        "word": "BALL",
+        "connection": "Softball",
+        "highlight": "Soft"
+      },
+      {
+        "word": "SPOKEN",
+        "connection": "Soft-spoken",
+        "highlight": "Soft"
+      },
+      {
+        "word": "SERVE",
+        "connection": "Soft serve (ice cream)",
+        "highlight": "Soft"
+      }
+    ],
+    "question": "How many clues did you need?",
+    "cta": "Follow for a new puzzle every day"
+  },
+  "instagramTrial": null,
+  "tiktokGrowth": {
+    "sourceDate": "2026-07-02",
+    "threadNumber": 137,
+    "answer": "MARKET",
+    "clues": [
+      {
+        "word": "FLEA",
+        "connection": "Flea market"
+      },
+      {
+        "word": "SUPER",
+        "connection": "Supermarket"
+      },
+      {
+        "word": "STOCK",
+        "connection": "Stock market"
+      },
+      {
+        "word": "BLACK",
+        "connection": "Black market"
+      },
+      {
+        "word": "BULL",
+        "connection": "Bull market"
+      }
+    ],
+    "format": "video",
+    "caption": "Thread #137 🧵\n\nCan you connect all five words? 🧵\n\nComment the number of clues you needed: 1–5. No spoilers 🤫\n\nFollow for a new word puzzle every day.\n\n#DailyThreadArchive #WordGame #WordPuzzle #BrainTeaser",
+    "reel": {
+      "threadNumber": 137,
+      "mode": "join",
+      "answer": "MARKET",
+      "answerNarrationStartMs": 26600,
+      "clues": [
+        {
+          "word": "FLEA",
+          "connection": "Flea market"
+        },
+        {
+          "word": "SUPER",
+          "connection": "Supermarket"
+        },
+        {
+          "word": "STOCK",
+          "connection": "Stock market"
+        },
+        {
+          "word": "BLACK",
+          "connection": "Black market"
+        },
+        {
+          "word": "BULL",
+          "connection": "Bull market"
+        }
+      ],
+      "question": "How many clues did you need?",
+      "cta": "Follow for a new puzzle every day"
+    }
+  },
+  "generatedAt": "2026-12-24T14:02:25.532Z"
+}

@@ -1,0 +1,176 @@
+{
+  "templateVersion": "2026-08-07-v7-instagram-trials",
+  "postDate": "2026-12-27",
+  "sourceDate": "2026-12-26",
+  "threadNumber": 314,
+  "answer": "EDGE",
+  "clues": [
+    {
+      "word": "CUTTING",
+      "connection": "Cutting edge"
+    },
+    {
+      "word": "RAZOR",
+      "connection": "Razor's edge"
+    },
+    {
+      "word": "WATER",
+      "connection": "Water's edge"
+    },
+    {
+      "word": "KNIFE",
+      "connection": "Knife edge"
+    },
+    {
+      "word": "CLIFF",
+      "connection": "Cliff edge"
+    }
+  ],
+  "caption": "Thread #314 🧵\n\nOne hidden word makes a word or phrase with each of the five clues.\n\nStart with CUTTING. Swipe when you need another clue.\n\nHow many clues did you need?",
+  "altText": [
+    "Daily Thread #314. Clues revealed: CUTTING. Find the word connecting all five clues.",
+    "Daily Thread #314. Clues revealed: CUTTING, RAZOR. Find the word connecting all five clues.",
+    "Daily Thread #314. Clues revealed: CUTTING, RAZOR, WATER. Find the word connecting all five clues.",
+    "Daily Thread #314. Clues revealed: CUTTING, RAZOR, WATER, KNIFE. Find the word connecting all five clues.",
+    "Daily Thread #314. Clues revealed: CUTTING, RAZOR, WATER, KNIFE, CLIFF. Find the word connecting all five clues.",
+    "Daily Thread #314 answer: EDGE. Connections: Cutting edge, Razor's edge, Water's edge, Knife edge, Cliff edge.",
+    "Daily Thread. One word, five clues, every day. Play free on iPhone through the link in bio."
+  ],
+  "reelCaption": "Could you connect all five? 🧵\n\nCUTTING was clue one. How many clues did you need?\n\nComment 1–5. No spoilers 🤫\n\nPlay today’s Daily Thread free on iPhone. Link in bio.\n\n#DailyThread #WordGame #WordPuzzle #BrainTeaser",
+  "reelAltText": "Daily Thread #314 word-puzzle Reel. The clues CUTTING, RAZOR, WATER, KNIFE, CLIFF appear one every five seconds. The answer EDGE makes: Cutting edge, Razor's edge, Water's edge, Knife edge, Cliff edge.",
+  "reel": {
+    "threadNumber": 314,
+    "mode": "phrase",
+    "answer": "EDGE",
+    "answerNarrationStartMs": 26600,
+    "clues": [
+      {
+        "word": "CUTTING",
+        "connection": "Cutting edge",
+        "highlight": "edge"
+      },
+      {
+        "word": "RAZOR",
+        "connection": "Razor's edge",
+        "highlight": "edge"
+      },
+      {
+        "word": "WATER",
+        "connection": "Water's edge",
+        "highlight": "edge"
+      },
+      {
+        "word": "KNIFE",
+        "connection": "Knife edge",
+        "highlight": "edge"
+      },
+      {
+        "word": "CLIFF",
+        "connection": "Cliff edge",
+        "highlight": "edge"
+      }
+    ]
+  },
+  "tiktokCaption": "Could you get it from clue one? 🧵\n\nComment the number of clues you needed: 1–5. No spoilers 🤫\n\nFollow for a new word puzzle every day.\n\n#DailyThreadToday #WordGame #WordPuzzle #BrainTeaser",
+  "tiktokReel": {
+    "threadNumber": 314,
+    "mode": "phrase",
+    "answer": "EDGE",
+    "answerNarrationStartMs": 26600,
+    "clues": [
+      {
+        "word": "CUTTING",
+        "connection": "Cutting edge",
+        "highlight": "edge"
+      },
+      {
+        "word": "RAZOR",
+        "connection": "Razor's edge",
+        "highlight": "edge"
+      },
+      {
+        "word": "WATER",
+        "connection": "Water's edge",
+        "highlight": "edge"
+      },
+      {
+        "word": "KNIFE",
+        "connection": "Knife edge",
+        "highlight": "edge"
+      },
+      {
+        "word": "CLIFF",
+        "connection": "Cliff edge",
+        "highlight": "edge"
+      }
+    ],
+    "question": "How many clues did you need?",
+    "cta": "Follow for a new puzzle every day"
+  },
+  "instagramTrial": null,
+  "tiktokGrowth": {
+    "sourceDate": "2026-07-01",
+    "threadNumber": 136,
+    "answer": "MAP",
+    "clues": [
+      {
+        "word": "ROAD",
+        "connection": "Roadmap"
+      },
+      {
+        "word": "OFF",
+        "connection": "Off the map"
+      },
+      {
+        "word": "TREASURE",
+        "connection": "Treasure map"
+      },
+      {
+        "word": "MIND",
+        "connection": "Mind map"
+      },
+      {
+        "word": "WORLD",
+        "connection": "World map"
+      }
+    ],
+    "format": "video",
+    "caption": "Thread #136 🧵\n\nCan you connect all five words? 🧵\n\nComment the number of clues you needed: 1–5. No spoilers 🤫\n\nFollow for a new word puzzle every day.\n\n#DailyThreadArchive #WordGame #WordPuzzle #BrainTeaser",
+    "reel": {
+      "threadNumber": 136,
+      "mode": "phrase",
+      "answer": "MAP",
+      "answerNarrationStartMs": 26600,
+      "clues": [
+        {
+          "word": "ROAD",
+          "connection": "Roadmap",
+          "highlight": "map"
+        },
+        {
+          "word": "OFF",
+          "connection": "Off the map",
+          "highlight": "map"
+        },
+        {
+          "word": "TREASURE",
+          "connection": "Treasure map",
+          "highlight": "map"
+        },
+        {
+          "word": "MIND",
+          "connection": "Mind map",
+          "highlight": "map"
+        },
+        {
+          "word": "WORLD",
+          "connection": "World map",
+          "highlight": "map"
+        }
+      ],
+      "question": "How many clues did you need?",
+      "cta": "Follow for a new puzzle every day"
+    }
+  },
+  "generatedAt": "2026-12-24T14:02:24.728Z"
+}
