@@ -1,0 +1,35 @@
+{
+  "threadNumber": 317,
+  "mode": "phrase",
+  "answer": "FINGER",
+  "answerNarrationStartMs": 26600,
+  "clues": [
+    {
+      "word": "BUTTER",
+      "connection": "Butterfingers",
+      "highlight": "finger"
+    },
+    {
+      "word": "LADY",
+      "connection": "Ladyfinger (biscuit)",
+      "highlight": "finger"
+    },
+    {
+      "word": "FISH",
+      "connection": "Fish finger",
+      "highlight": "finger"
+    },
+    {
+      "word": "PRINT",
+      "connection": "Fingerprint",
+      "highlight": "Finger"
+    },
+    {
+      "word": "POINT",
+      "connection": "Point the finger",
+      "highlight": "finger"
+    }
+  ],
+  "question": "How many clues did you need?",
+  "cta": "Follow for a new puzzle every day"
+}

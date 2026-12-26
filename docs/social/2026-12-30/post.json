@@ -1,0 +1,171 @@
+{
+  "templateVersion": "2026-08-07-v7-instagram-trials",
+  "postDate": "2026-12-30",
+  "sourceDate": "2026-12-29",
+  "threadNumber": 317,
+  "answer": "FINGER",
+  "clues": [
+    {
+      "word": "BUTTER",
+      "connection": "Butterfingers"
+    },
+    {
+      "word": "LADY",
+      "connection": "Ladyfinger (biscuit)"
+    },
+    {
+      "word": "FISH",
+      "connection": "Fish finger"
+    },
+    {
+      "word": "PRINT",
+      "connection": "Fingerprint"
+    },
+    {
+      "word": "POINT",
+      "connection": "Point the finger"
+    }
+  ],
+  "caption": "Thread #317 🧵\n\nOne hidden word makes a word or phrase with each of the five clues.\n\nStart with BUTTER. Swipe when you need another clue.\n\nHow many clues did you need?",
+  "altText": [
+    "Daily Thread #317. Clues revealed: BUTTER. Find the word connecting all five clues.",
+    "Daily Thread #317. Clues revealed: BUTTER, LADY. Find the word connecting all five clues.",
+    "Daily Thread #317. Clues revealed: BUTTER, LADY, FISH. Find the word connecting all five clues.",
+    "Daily Thread #317. Clues revealed: BUTTER, LADY, FISH, PRINT. Find the word connecting all five clues.",
+    "Daily Thread #317. Clues revealed: BUTTER, LADY, FISH, PRINT, POINT. Find the word connecting all five clues.",
+    "Daily Thread #317 answer: FINGER. Connections: Butterfingers, Ladyfinger (biscuit), Fish finger, Fingerprint, Point the finger.",
+    "Daily Thread. One word, five clues, every day. Play free on iPhone through the link in bio."
+  ],
+  "reelCaption": "Could you connect all five? 🧵\n\nBUTTER was clue one. How many clues did you need?\n\nComment 1–5. No spoilers 🤫\n\nPlay today’s Daily Thread free on iPhone. Link in bio.\n\n#DailyThread #WordGame #WordPuzzle #BrainTeaser",
+  "reelAltText": "Daily Thread #317 word-puzzle Reel. The clues BUTTER, LADY, FISH, PRINT, POINT appear one every five seconds. The answer FINGER makes: Butterfingers, Ladyfinger (biscuit), Fish finger, Fingerprint, Point the finger.",
+  "reel": {
+    "threadNumber": 317,
+    "mode": "phrase",
+    "answer": "FINGER",
+    "answerNarrationStartMs": 26600,
+    "clues": [
+      {
+        "word": "BUTTER",
+        "connection": "Butterfingers",
+        "highlight": "finger"
+      },
+      {
+        "word": "LADY",
+        "connection": "Ladyfinger (biscuit)",
+        "highlight": "finger"
+      },
+      {
+        "word": "FISH",
+        "connection": "Fish finger",
+        "highlight": "finger"
+      },
+      {
+        "word": "PRINT",
+        "connection": "Fingerprint",
+        "highlight": "Finger"
+      },
+      {
+        "word": "POINT",
+        "connection": "Point the finger",
+        "highlight": "finger"
+      }
+    ]
+  },
+  "tiktokCaption": "Could you get it from clue one? 🧵\n\nComment the number of clues you needed: 1–5. No spoilers 🤫\n\nFollow for a new word puzzle every day.\n\n#DailyThreadToday #WordGame #WordPuzzle #BrainTeaser",
+  "tiktokReel": {
+    "threadNumber": 317,
+    "mode": "phrase",
+    "answer": "FINGER",
+    "answerNarrationStartMs": 26600,
+    "clues": [
+      {
+        "word": "BUTTER",
+        "connection": "Butterfingers",
+        "highlight": "finger"
+      },
+      {
+        "word": "LADY",
+        "connection": "Ladyfinger (biscuit)",
+        "highlight": "finger"
+      },
+      {
+        "word": "FISH",
+        "connection": "Fish finger",
+        "highlight": "finger"
+      },
+      {
+        "word": "PRINT",
+        "connection": "Fingerprint",
+        "highlight": "Finger"
+      },
+      {
+        "word": "POINT",
+        "connection": "Point the finger",
+        "highlight": "finger"
+      }
+    ],
+    "question": "How many clues did you need?",
+    "cta": "Follow for a new puzzle every day"
+  },
+  "instagramTrial": null,
+  "tiktokGrowth": {
+    "sourceDate": "2026-07-04",
+    "threadNumber": 139,
+    "answer": "BAND",
+    "clues": [
+      {
+        "word": "BROAD",
+        "connection": "Broadband"
+      },
+      {
+        "word": "RUBBER",
+        "connection": "Rubber band"
+      },
+      {
+        "word": "ARM",
+        "connection": "Armband"
+      },
+      {
+        "word": "WAGON",
+        "connection": "Bandwagon"
+      },
+      {
+        "word": "WEDDING",
+        "connection": "Wedding band"
+      }
+    ],
+    "format": "video",
+    "caption": "Thread #139 🧵\n\nCan you connect all five words? 🧵\n\nComment the number of clues you needed: 1–5. No spoilers 🤫\n\nFollow for a new word puzzle every day.\n\n#DailyThreadArchive #WordGame #WordPuzzle #BrainTeaser",
+    "reel": {
+      "threadNumber": 139,
+      "mode": "join",
+      "answer": "BAND",
+      "answerNarrationStartMs": 26600,
+      "clues": [
+        {
+          "word": "BROAD",
+          "connection": "Broadband"
+        },
+        {
+          "word": "RUBBER",
+          "connection": "Rubber band"
+        },
+        {
+          "word": "ARM",
+          "connection": "Armband"
+        },
+        {
+          "word": "WAGON",
+          "connection": "Bandwagon"
+        },
+        {
+          "word": "WEDDING",
+          "connection": "Wedding band"
+        }
+      ],
+      "question": "How many clues did you need?",
+      "cta": "Follow for a new puzzle every day"
+    }
+  },
+  "generatedAt": "2026-12-26T13:33:37.777Z"
+}
