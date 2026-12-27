@@ -1,0 +1,176 @@
+{
+  "templateVersion": "2026-08-07-v7-instagram-trials",
+  "postDate": "2026-12-31",
+  "sourceDate": "2026-12-30",
+  "threadNumber": 318,
+  "answer": "MOON",
+  "clues": [
+    {
+      "word": "HONEY",
+      "connection": "Honeymoon"
+    },
+    {
+      "word": "ONCE",
+      "connection": "Once in a blue moon"
+    },
+    {
+      "word": "FULL",
+      "connection": "Full moon"
+    },
+    {
+      "word": "WALK",
+      "connection": "Moonwalk"
+    },
+    {
+      "word": "LIGHT",
+      "connection": "Moonlight"
+    }
+  ],
+  "caption": "Thread #318 🧵\n\nOne hidden word makes a word or phrase with each of the five clues.\n\nStart with HONEY. Swipe when you need another clue.\n\nHow many clues did you need?",
+  "altText": [
+    "Daily Thread #318. Clues revealed: HONEY. Find the word connecting all five clues.",
+    "Daily Thread #318. Clues revealed: HONEY, ONCE. Find the word connecting all five clues.",
+    "Daily Thread #318. Clues revealed: HONEY, ONCE, FULL. Find the word connecting all five clues.",
+    "Daily Thread #318. Clues revealed: HONEY, ONCE, FULL, WALK. Find the word connecting all five clues.",
+    "Daily Thread #318. Clues revealed: HONEY, ONCE, FULL, WALK, LIGHT. Find the word connecting all five clues.",
+    "Daily Thread #318 answer: MOON. Connections: Honeymoon, Once in a blue moon, Full moon, Moonwalk, Moonlight.",
+    "Daily Thread. One word, five clues, every day. Play free on iPhone through the link in bio."
+  ],
+  "reelCaption": "Could you connect all five? 🧵\n\nHONEY was clue one. How many clues did you need?\n\nComment 1–5. No spoilers 🤫\n\nPlay today’s Daily Thread free on iPhone. Link in bio.\n\n#DailyThread #WordGame #WordPuzzle #BrainTeaser",
+  "reelAltText": "Daily Thread #318 word-puzzle Reel. The clues HONEY, ONCE, FULL, WALK, LIGHT appear one every five seconds. The answer MOON makes: Honeymoon, Once in a blue moon, Full moon, Moonwalk, Moonlight.",
+  "reel": {
+    "threadNumber": 318,
+    "mode": "phrase",
+    "answer": "MOON",
+    "answerNarrationStartMs": 26600,
+    "clues": [
+      {
+        "word": "HONEY",
+        "connection": "Honeymoon",
+        "highlight": "moon"
+      },
+      {
+        "word": "ONCE",
+        "connection": "Once in a blue moon",
+        "highlight": "moon"
+      },
+      {
+        "word": "FULL",
+        "connection": "Full moon",
+        "highlight": "moon"
+      },
+      {
+        "word": "WALK",
+        "connection": "Moonwalk",
+        "highlight": "Moon"
+      },
+      {
+        "word": "LIGHT",
+        "connection": "Moonlight",
+        "highlight": "Moon"
+      }
+    ]
+  },
+  "tiktokCaption": "Could you get it from clue one? 🧵\n\nComment the number of clues you needed: 1–5. No spoilers 🤫\n\nFollow for a new word puzzle every day.\n\n#DailyThreadToday #WordGame #WordPuzzle #BrainTeaser",
+  "tiktokReel": {
+    "threadNumber": 318,
+    "mode": "phrase",
+    "answer": "MOON",
+    "answerNarrationStartMs": 26600,
+    "clues": [
+      {
+        "word": "HONEY",
+        "connection": "Honeymoon",
+        "highlight": "moon"
+      },
+      {
+        "word": "ONCE",
+        "connection": "Once in a blue moon",
+        "highlight": "moon"
+      },
+      {
+        "word": "FULL",
+        "connection": "Full moon",
+        "highlight": "moon"
+      },
+      {
+        "word": "WALK",
+        "connection": "Moonwalk",
+        "highlight": "Moon"
+      },
+      {
+        "word": "LIGHT",
+        "connection": "Moonlight",
+        "highlight": "Moon"
+      }
+    ],
+    "question": "How many clues did you need?",
+    "cta": "Follow for a new puzzle every day"
+  },
+  "instagramTrial": null,
+  "tiktokGrowth": {
+    "sourceDate": "2026-07-05",
+    "threadNumber": 140,
+    "answer": "ROUGH",
+    "clues": [
+      {
+        "word": "DIAMOND",
+        "connection": "Diamond in the rough"
+      },
+      {
+        "word": "DRAFT",
+        "connection": "Rough draft"
+      },
+      {
+        "word": "RIDER",
+        "connection": "Rough Riders"
+      },
+      {
+        "word": "HOUSE",
+        "connection": "Roughhouse"
+      },
+      {
+        "word": "PATCH",
+        "connection": "Rough patch"
+      }
+    ],
+    "format": "video",
+    "caption": "Thread #140 🧵\n\nCan you connect all five words? 🧵\n\nComment the number of clues you needed: 1–5. No spoilers 🤫\n\nFollow for a new word puzzle every day.\n\n#DailyThreadArchive #WordGame #WordPuzzle #BrainTeaser",
+    "reel": {
+      "threadNumber": 140,
+      "mode": "phrase",
+      "answer": "ROUGH",
+      "answerNarrationStartMs": 26600,
+      "clues": [
+        {
+          "word": "DIAMOND",
+          "connection": "Diamond in the rough",
+          "highlight": "rough"
+        },
+        {
+          "word": "DRAFT",
+          "connection": "Rough draft",
+          "highlight": "Rough"
+        },
+        {
+          "word": "RIDER",
+          "connection": "Rough Riders",
+          "highlight": "Rough"
+        },
+        {
+          "word": "HOUSE",
+          "connection": "Roughhouse",
+          "highlight": "Rough"
+        },
+        {
+          "word": "PATCH",
+          "connection": "Rough patch",
+          "highlight": "Rough"
+        }
+      ],
+      "question": "How many clues did you need?",
+      "cta": "Follow for a new puzzle every day"
+    }
+  },
+  "generatedAt": "2026-12-27T17:40:18.379Z"
+}
