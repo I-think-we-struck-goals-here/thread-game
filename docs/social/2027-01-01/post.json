@@ -1,0 +1,141 @@
+{
+  "templateVersion": "2026-08-07-v7-instagram-trials",
+  "postDate": "2027-01-01",
+  "sourceDate": "2026-12-31",
+  "threadNumber": 319,
+  "answer": "TRAIN",
+  "clues": [
+    {
+      "word": "THOUGHT",
+      "connection": "Train of thought"
+    },
+    {
+      "word": "GRAVY",
+      "connection": "Gravy train"
+    },
+    {
+      "word": "BRAIN",
+      "connection": "Brain training"
+    },
+    {
+      "word": "WRECK",
+      "connection": "Train wreck"
+    },
+    {
+      "word": "STATION",
+      "connection": "Train station"
+    }
+  ],
+  "caption": "Thread #319 🧵\n\nOne hidden word makes a word or phrase with each of the five clues.\n\nStart with THOUGHT. Swipe when you need another clue.\n\nHow many clues did you need?",
+  "altText": [
+    "Daily Thread #319. Clues revealed: THOUGHT. Find the word connecting all five clues.",
+    "Daily Thread #319. Clues revealed: THOUGHT, GRAVY. Find the word connecting all five clues.",
+    "Daily Thread #319. Clues revealed: THOUGHT, GRAVY, BRAIN. Find the word connecting all five clues.",
+    "Daily Thread #319. Clues revealed: THOUGHT, GRAVY, BRAIN, WRECK. Find the word connecting all five clues.",
+    "Daily Thread #319. Clues revealed: THOUGHT, GRAVY, BRAIN, WRECK, STATION. Find the word connecting all five clues.",
+    "Daily Thread #319 answer: TRAIN. Connections: Train of thought, Gravy train, Brain training, Train wreck, Train station.",
+    "Daily Thread. One word, five clues, every day. Play free on iPhone through the link in bio."
+  ],
+  "reelCaption": "Could you connect all five? 🧵\n\nTHOUGHT was clue one. How many clues did you need?\n\nComment 1–5. No spoilers 🤫\n\nPlay today’s Daily Thread free on iPhone. Link in bio.\n\n#DailyThread #WordGame #WordPuzzle #BrainTeaser",
+  "reelAltText": "Daily Thread #319 word-puzzle Reel. The clues THOUGHT, GRAVY, BRAIN, WRECK, STATION appear one every five seconds. The answer TRAIN makes: Train of thought, Gravy train, Brain training, Train wreck, Train station.",
+  "reel": {
+    "threadNumber": 319,
+    "mode": "phrase",
+    "answer": "TRAIN",
+    "answerNarrationStartMs": 26600,
+    "clues": [
+      {
+        "word": "THOUGHT",
+        "connection": "Train of thought",
+        "highlight": "Train"
+      },
+      {
+        "word": "GRAVY",
+        "connection": "Gravy train",
+        "highlight": "train"
+      },
+      {
+        "word": "BRAIN",
+        "connection": "Brain training",
+        "highlight": "train"
+      },
+      {
+        "word": "WRECK",
+        "connection": "Train wreck",
+        "highlight": "Train"
+      },
+      {
+        "word": "STATION",
+        "connection": "Train station",
+        "highlight": "Train"
+      }
+    ]
+  },
+  "tiktokCaption": "Could you get it from clue one? 🧵\n\nComment the number of clues you needed: 1–5. No spoilers 🤫\n\nFollow for a new word puzzle every day.\n\n#DailyThreadToday #WordGame #WordPuzzle #BrainTeaser",
+  "tiktokReel": {
+    "threadNumber": 319,
+    "mode": "phrase",
+    "answer": "TRAIN",
+    "answerNarrationStartMs": 26600,
+    "clues": [
+      {
+        "word": "THOUGHT",
+        "connection": "Train of thought",
+        "highlight": "Train"
+      },
+      {
+        "word": "GRAVY",
+        "connection": "Gravy train",
+        "highlight": "train"
+      },
+      {
+        "word": "BRAIN",
+        "connection": "Brain training",
+        "highlight": "train"
+      },
+      {
+        "word": "WRECK",
+        "connection": "Train wreck",
+        "highlight": "Train"
+      },
+      {
+        "word": "STATION",
+        "connection": "Train station",
+        "highlight": "Train"
+      }
+    ],
+    "question": "How many clues did you need?",
+    "cta": "Follow for a new puzzle every day"
+  },
+  "instagramTrial": null,
+  "tiktokGrowth": {
+    "sourceDate": "2026-07-06",
+    "threadNumber": 141,
+    "answer": "SEED",
+    "clues": [
+      {
+        "word": "SESAME",
+        "connection": "Sesame seed"
+      },
+      {
+        "word": "BIRD",
+        "connection": "Birdseed"
+      },
+      {
+        "word": "DOUBT",
+        "connection": "Seed of doubt"
+      },
+      {
+        "word": "SUN",
+        "connection": "Sunflower seed"
+      },
+      {
+        "word": "PLANT",
+        "connection": "Plant a seed"
+      }
+    ],
+    "format": "photo",
+    "caption": "Thread #141 🧵\n\nSwipe one clue at a time. Stop as soon as you find the connection. 🧵\n\nComment the number of clues you needed: 1–5. No spoilers 🤫\n\nFollow for a new word puzzle every day.\n\n#DailyThreadArchive #WordGame #WordPuzzle #BrainTeaser"
+  },
+  "generatedAt": "2026-12-29T22:31:16.165Z"
+}

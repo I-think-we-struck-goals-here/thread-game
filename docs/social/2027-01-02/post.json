@@ -1,0 +1,176 @@
+{
+  "templateVersion": "2026-08-07-v7-instagram-trials",
+  "postDate": "2027-01-02",
+  "sourceDate": "2027-01-01",
+  "threadNumber": 320,
+  "answer": "WRAP",
+  "clues": [
+    {
+      "word": "SHRINK",
+      "connection": "Shrink-wrap"
+    },
+    {
+      "word": "UNDER",
+      "connection": "Under wraps"
+    },
+    {
+      "word": "GIFT",
+      "connection": "Gift wrap"
+    },
+    {
+      "word": "BUBBLE",
+      "connection": "Bubble wrap"
+    },
+    {
+      "word": "CHRISTMAS",
+      "connection": "Christmas wrapping paper"
+    }
+  ],
+  "caption": "Thread #320 🧵\n\nOne hidden word makes a word or phrase with each of the five clues.\n\nStart with SHRINK. Swipe when you need another clue.\n\nHow many clues did you need?",
+  "altText": [
+    "Daily Thread #320. Clues revealed: SHRINK. Find the word connecting all five clues.",
+    "Daily Thread #320. Clues revealed: SHRINK, UNDER. Find the word connecting all five clues.",
+    "Daily Thread #320. Clues revealed: SHRINK, UNDER, GIFT. Find the word connecting all five clues.",
+    "Daily Thread #320. Clues revealed: SHRINK, UNDER, GIFT, BUBBLE. Find the word connecting all five clues.",
+    "Daily Thread #320. Clues revealed: SHRINK, UNDER, GIFT, BUBBLE, CHRISTMAS. Find the word connecting all five clues.",
+    "Daily Thread #320 answer: WRAP. Connections: Shrink-wrap, Under wraps, Gift wrap, Bubble wrap, Christmas wrapping paper.",
+    "Daily Thread. One word, five clues, every day. Play free on iPhone through the link in bio."
+  ],
+  "reelCaption": "Could you connect all five? 🧵\n\nSHRINK was clue one. How many clues did you need?\n\nComment 1–5. No spoilers 🤫\n\nPlay today’s Daily Thread free on iPhone. Link in bio.\n\n#DailyThread #WordGame #WordPuzzle #BrainTeaser",
+  "reelAltText": "Daily Thread #320 word-puzzle Reel. The clues SHRINK, UNDER, GIFT, BUBBLE, CHRISTMAS appear one every five seconds. The answer WRAP makes: Shrink-wrap, Under wraps, Gift wrap, Bubble wrap, Christmas wrapping paper.",
+  "reel": {
+    "threadNumber": 320,
+    "mode": "phrase",
+    "answer": "WRAP",
+    "answerNarrationStartMs": 26600,
+    "clues": [
+      {
+        "word": "SHRINK",
+        "connection": "Shrink-wrap",
+        "highlight": "wrap"
+      },
+      {
+        "word": "UNDER",
+        "connection": "Under wraps",
+        "highlight": "wrap"
+      },
+      {
+        "word": "GIFT",
+        "connection": "Gift wrap",
+        "highlight": "wrap"
+      },
+      {
+        "word": "BUBBLE",
+        "connection": "Bubble wrap",
+        "highlight": "wrap"
+      },
+      {
+        "word": "CHRISTMAS",
+        "connection": "Christmas wrapping paper",
+        "highlight": "wrap"
+      }
+    ]
+  },
+  "tiktokCaption": "Could you get it from clue one? 🧵\n\nComment the number of clues you needed: 1–5. No spoilers 🤫\n\nFollow for a new word puzzle every day.\n\n#DailyThreadToday #WordGame #WordPuzzle #BrainTeaser",
+  "tiktokReel": {
+    "threadNumber": 320,
+    "mode": "phrase",
+    "answer": "WRAP",
+    "answerNarrationStartMs": 26600,
+    "clues": [
+      {
+        "word": "SHRINK",
+        "connection": "Shrink-wrap",
+        "highlight": "wrap"
+      },
+      {
+        "word": "UNDER",
+        "connection": "Under wraps",
+        "highlight": "wrap"
+      },
+      {
+        "word": "GIFT",
+        "connection": "Gift wrap",
+        "highlight": "wrap"
+      },
+      {
+        "word": "BUBBLE",
+        "connection": "Bubble wrap",
+        "highlight": "wrap"
+      },
+      {
+        "word": "CHRISTMAS",
+        "connection": "Christmas wrapping paper",
+        "highlight": "wrap"
+      }
+    ],
+    "question": "How many clues did you need?",
+    "cta": "Follow for a new puzzle every day"
+  },
+  "instagramTrial": null,
+  "tiktokGrowth": {
+    "sourceDate": "2026-07-07",
+    "threadNumber": 142,
+    "answer": "ROOT",
+    "clues": [
+      {
+        "word": "SQUARE",
+        "connection": "Square root"
+      },
+      {
+        "word": "GRASS",
+        "connection": "Grassroots"
+      },
+      {
+        "word": "CANAL",
+        "connection": "Root canal"
+      },
+      {
+        "word": "BEER",
+        "connection": "Root beer"
+      },
+      {
+        "word": "TREE",
+        "connection": "Tree roots"
+      }
+    ],
+    "format": "video",
+    "caption": "Thread #142 🧵\n\nCan you connect all five words? 🧵\n\nComment the number of clues you needed: 1–5. No spoilers 🤫\n\nFollow for a new word puzzle every day.\n\n#DailyThreadArchive #WordGame #WordPuzzle #BrainTeaser",
+    "reel": {
+      "threadNumber": 142,
+      "mode": "phrase",
+      "answer": "ROOT",
+      "answerNarrationStartMs": 26600,
+      "clues": [
+        {
+          "word": "SQUARE",
+          "connection": "Square root",
+          "highlight": "root"
+        },
+        {
+          "word": "GRASS",
+          "connection": "Grassroots",
+          "highlight": "root"
+        },
+        {
+          "word": "CANAL",
+          "connection": "Root canal",
+          "highlight": "Root"
+        },
+        {
+          "word": "BEER",
+          "connection": "Root beer",
+          "highlight": "Root"
+        },
+        {
+          "word": "TREE",
+          "connection": "Tree roots",
+          "highlight": "root"
+        }
+      ],
+      "question": "How many clues did you need?",
+      "cta": "Follow for a new puzzle every day"
+    }
+  },
+  "generatedAt": "2026-12-29T22:31:16.957Z"
+}

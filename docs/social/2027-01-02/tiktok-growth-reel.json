@@ -1,0 +1,35 @@
+{
+  "threadNumber": 142,
+  "mode": "phrase",
+  "answer": "ROOT",
+  "answerNarrationStartMs": 26600,
+  "clues": [
+    {
+      "word": "SQUARE",
+      "connection": "Square root",
+      "highlight": "root"
+    },
+    {
+      "word": "GRASS",
+      "connection": "Grassroots",
+      "highlight": "root"
+    },
+    {
+      "word": "CANAL",
+      "connection": "Root canal",
+      "highlight": "Root"
+    },
+    {
+      "word": "BEER",
+      "connection": "Root beer",
+      "highlight": "Root"
+    },
+    {
+      "word": "TREE",
+      "connection": "Tree roots",
+      "highlight": "root"
+    }
+  ],
+  "question": "How many clues did you need?",
+  "cta": "Follow for a new puzzle every day"
+}
