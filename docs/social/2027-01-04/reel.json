@@ -1,0 +1,33 @@
+{
+  "threadNumber": 322,
+  "mode": "phrase",
+  "answer": "MOUSE",
+  "answerNarrationStartMs": 26600,
+  "clues": [
+    {
+      "word": "QUIET",
+      "connection": "Quiet as a mouse",
+      "highlight": "mouse"
+    },
+    {
+      "word": "TRAP",
+      "connection": "Mousetrap",
+      "highlight": "Mouse"
+    },
+    {
+      "word": "PAD",
+      "connection": "Mouse pad",
+      "highlight": "Mouse"
+    },
+    {
+      "word": "MICKEY",
+      "connection": "Mickey Mouse",
+      "highlight": "Mouse"
+    },
+    {
+      "word": "COMPUTER",
+      "connection": "Computer mouse",
+      "highlight": "mouse"
+    }
+  ]
+}

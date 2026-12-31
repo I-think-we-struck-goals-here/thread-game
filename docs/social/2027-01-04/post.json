@@ -1,0 +1,176 @@
+{
+  "templateVersion": "2026-08-07-v7-instagram-trials",
+  "postDate": "2027-01-04",
+  "sourceDate": "2027-01-03",
+  "threadNumber": 322,
+  "answer": "MOUSE",
+  "clues": [
+    {
+      "word": "QUIET",
+      "connection": "Quiet as a mouse"
+    },
+    {
+      "word": "TRAP",
+      "connection": "Mousetrap"
+    },
+    {
+      "word": "PAD",
+      "connection": "Mouse pad"
+    },
+    {
+      "word": "MICKEY",
+      "connection": "Mickey Mouse"
+    },
+    {
+      "word": "COMPUTER",
+      "connection": "Computer mouse"
+    }
+  ],
+  "caption": "Thread #322 🧵\n\nOne hidden word makes a word or phrase with each of the five clues.\n\nStart with QUIET. Swipe when you need another clue.\n\nHow many clues did you need?",
+  "altText": [
+    "Daily Thread #322. Clues revealed: QUIET. Find the word connecting all five clues.",
+    "Daily Thread #322. Clues revealed: QUIET, TRAP. Find the word connecting all five clues.",
+    "Daily Thread #322. Clues revealed: QUIET, TRAP, PAD. Find the word connecting all five clues.",
+    "Daily Thread #322. Clues revealed: QUIET, TRAP, PAD, MICKEY. Find the word connecting all five clues.",
+    "Daily Thread #322. Clues revealed: QUIET, TRAP, PAD, MICKEY, COMPUTER. Find the word connecting all five clues.",
+    "Daily Thread #322 answer: MOUSE. Connections: Quiet as a mouse, Mousetrap, Mouse pad, Mickey Mouse, Computer mouse.",
+    "Daily Thread. One word, five clues, every day. Play free on iPhone through the link in bio."
+  ],
+  "reelCaption": "Could you connect all five? 🧵\n\nQUIET was clue one. How many clues did you need?\n\nComment 1–5. No spoilers 🤫\n\nPlay today’s Daily Thread free on iPhone. Link in bio.\n\n#DailyThread #WordGame #WordPuzzle #BrainTeaser",
+  "reelAltText": "Daily Thread #322 word-puzzle Reel. The clues QUIET, TRAP, PAD, MICKEY, COMPUTER appear one every five seconds. The answer MOUSE makes: Quiet as a mouse, Mousetrap, Mouse pad, Mickey Mouse, Computer mouse.",
+  "reel": {
+    "threadNumber": 322,
+    "mode": "phrase",
+    "answer": "MOUSE",
+    "answerNarrationStartMs": 26600,
+    "clues": [
+      {
+        "word": "QUIET",
+        "connection": "Quiet as a mouse",
+        "highlight": "mouse"
+      },
+      {
+        "word": "TRAP",
+        "connection": "Mousetrap",
+        "highlight": "Mouse"
+      },
+      {
+        "word": "PAD",
+        "connection": "Mouse pad",
+        "highlight": "Mouse"
+      },
+      {
+        "word": "MICKEY",
+        "connection": "Mickey Mouse",
+        "highlight": "Mouse"
+      },
+      {
+        "word": "COMPUTER",
+        "connection": "Computer mouse",
+        "highlight": "mouse"
+      }
+    ]
+  },
+  "tiktokCaption": "Could you get it from clue one? 🧵\n\nComment the number of clues you needed: 1–5. No spoilers 🤫\n\nFollow for a new word puzzle every day.\n\n#DailyThreadToday #WordGame #WordPuzzle #BrainTeaser",
+  "tiktokReel": {
+    "threadNumber": 322,
+    "mode": "phrase",
+    "answer": "MOUSE",
+    "answerNarrationStartMs": 26600,
+    "clues": [
+      {
+        "word": "QUIET",
+        "connection": "Quiet as a mouse",
+        "highlight": "mouse"
+      },
+      {
+        "word": "TRAP",
+        "connection": "Mousetrap",
+        "highlight": "Mouse"
+      },
+      {
+        "word": "PAD",
+        "connection": "Mouse pad",
+        "highlight": "Mouse"
+      },
+      {
+        "word": "MICKEY",
+        "connection": "Mickey Mouse",
+        "highlight": "Mouse"
+      },
+      {
+        "word": "COMPUTER",
+        "connection": "Computer mouse",
+        "highlight": "mouse"
+      }
+    ],
+    "question": "How many clues did you need?",
+    "cta": "Follow for a new puzzle every day"
+  },
+  "instagramTrial": null,
+  "tiktokGrowth": {
+    "sourceDate": "2026-07-09",
+    "threadNumber": 144,
+    "answer": "TAIL",
+    "clues": [
+      {
+        "word": "COCK",
+        "connection": "Cocktail"
+      },
+      {
+        "word": "PONY",
+        "connection": "Ponytail"
+      },
+      {
+        "word": "DOVE",
+        "connection": "Dovetail"
+      },
+      {
+        "word": "FAIRY",
+        "connection": "Fairy tale (tail/tale)"
+      },
+      {
+        "word": "SPIN",
+        "connection": "Tailspin"
+      }
+    ],
+    "format": "video",
+    "caption": "Thread #144 🧵\n\nCan you connect all five words? 🧵\n\nComment the number of clues you needed: 1–5. No spoilers 🤫\n\nFollow for a new word puzzle every day.\n\n#DailyThreadArchive #WordGame #WordPuzzle #BrainTeaser",
+    "reel": {
+      "threadNumber": 144,
+      "mode": "phrase",
+      "answer": "TAIL",
+      "answerNarrationStartMs": 26600,
+      "clues": [
+        {
+          "word": "COCK",
+          "connection": "Cocktail",
+          "highlight": "tail"
+        },
+        {
+          "word": "PONY",
+          "connection": "Ponytail",
+          "highlight": "tail"
+        },
+        {
+          "word": "DOVE",
+          "connection": "Dovetail",
+          "highlight": "tail"
+        },
+        {
+          "word": "FAIRY",
+          "connection": "Fairy tale (tail/tale)",
+          "highlight": "tail"
+        },
+        {
+          "word": "SPIN",
+          "connection": "Tailspin",
+          "highlight": "Tail"
+        }
+      ],
+      "question": "How many clues did you need?",
+      "cta": "Follow for a new puzzle every day"
+    }
+  },
+  "generatedAt": "2026-12-31T14:47:39.072Z"
+}

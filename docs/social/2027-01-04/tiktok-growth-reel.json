@@ -1,0 +1,35 @@
+{
+  "threadNumber": 144,
+  "mode": "phrase",
+  "answer": "TAIL",
+  "answerNarrationStartMs": 26600,
+  "clues": [
+    {
+      "word": "COCK",
+      "connection": "Cocktail",
+      "highlight": "tail"
+    },
+    {
+      "word": "PONY",
+      "connection": "Ponytail",
+      "highlight": "tail"
+    },
+    {
+      "word": "DOVE",
+      "connection": "Dovetail",
+      "highlight": "tail"
+    },
+    {
+      "word": "FAIRY",
+      "connection": "Fairy tale (tail/tale)",
+      "highlight": "tail"
+    },
+    {
+      "word": "SPIN",
+      "connection": "Tailspin",
+      "highlight": "Tail"
+    }
+  ],
+  "question": "How many clues did you need?",
+  "cta": "Follow for a new puzzle every day"
+}
