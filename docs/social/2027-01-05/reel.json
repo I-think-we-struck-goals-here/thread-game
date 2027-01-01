@@ -1,0 +1,28 @@
+{
+  "threadNumber": 323,
+  "mode": "join",
+  "answer": "SHOW",
+  "answerNarrationStartMs": 26600,
+  "clues": [
+    {
+      "word": "SIDE",
+      "connection": "Sideshow"
+    },
+    {
+      "word": "ROAD",
+      "connection": "Roadshow"
+    },
+    {
+      "word": "SLIDE",
+      "connection": "Slideshow"
+    },
+    {
+      "word": "TALK",
+      "connection": "Talk show"
+    },
+    {
+      "word": "GAME",
+      "connection": "Game show"
+    }
+  ]
+}
