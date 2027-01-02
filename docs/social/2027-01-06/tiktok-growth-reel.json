@@ -1,0 +1,35 @@
+{
+  "threadNumber": 146,
+  "mode": "phrase",
+  "answer": "BLANK",
+  "answerNarrationStartMs": 26600,
+  "clues": [
+    {
+      "word": "POINT",
+      "connection": "Point blank",
+      "highlight": "blank"
+    },
+    {
+      "word": "DRAW",
+      "connection": "Draw a blank",
+      "highlight": "blank"
+    },
+    {
+      "word": "CANVAS",
+      "connection": "Blank canvas",
+      "highlight": "Blank"
+    },
+    {
+      "word": "SPACE",
+      "connection": "Blank space",
+      "highlight": "Blank"
+    },
+    {
+      "word": "CHEQUE",
+      "connection": "Blank cheque",
+      "highlight": "Blank"
+    }
+  ],
+  "question": "How many clues did you need?",
+  "cta": "Follow for a new puzzle every day"
+}
